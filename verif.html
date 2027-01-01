@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Vérification des dates</title>
+<style>body{font:13px/1.5 ui-monospace,monospace;margin:20px;background:#fff;color:#141414}pre{white-space:pre-wrap}</style></head><body>
+<h1 style="font-size:16px">Dates de sortie : semaines.json comparé à Deezer</h1><p id="p">Chargement…</p><pre id="o"></pre>
+<script>{
+// ?id=2027-01-09 : une seule édition ; sans paramètre : toutes. Affiche les écarts et les dates manquantes.
+const $=i=>document.getElementById(i),nz=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\$/g,'s').replace(/&/g,' ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+let n=0;const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const one=u=>new Promise(f=>{const cb='v'+n++,s=document.createElement('script'),end=r=>{clearTimeout(t);window[cb]=()=>{};s.remove();f(r)},t=setTimeout(()=>end(null),8000);window[cb]=end;s.onerror=()=>end(null);s.src='https://api.deezer.com/'+u+(u.includes('?')?'&':'?')+'output=jsonp&callback='+cb;document.head.append(s)});
+const dz=async u=>{for(let k=0;k<3;k++){const r=await one(u);if(r&&!r.error)return r;await wait(1500)}return null};
+const M=['janv','fev','mars','avri','mai','juin','juil','aout','sept','oct','nov','dec'];
+const iso=x=>{if(x.j)return x.j;const m=/^sorti le (\d+)(?:er)? (\S+) (\d{4})/.exec(x.d||'');if(!m)return'';const k=nz(m[2]),i=M.findIndex(q=>k.startsWith(q));return i<0?'':`${m[3]}-${String(i+1).padStart(2,'0')}-${m[1].padStart(2,'0')}`};
+const has=(a,b)=>!!a&&!!b&&(' '+a+' ').includes(' '+b+' ');
+(async()=>{const W=await(await fetch('semaines.json',{cache:'no-cache'})).json(),id=new URLSearchParams(location.search).get('id'),L=W.filter(w=>!id||w.id==id).flatMap(w=>w.alb.map(x=>({w:w.id,x}))),out=[];let i=0,ok=0;
+ const job=async({w,x})=>{const div=x.a=='Artistes divers',a0=x.a.split(/ & | avec |, /)[0];let c=[];
+  for(const q of[(div?'':x.a+' ')+x.t,(div?'':a0+' ')+x.t.split(/ : | \/ /)[0]]){const r=await dz('search/album?limit=25&q='+encodeURIComponent(q));c=(r?.data||[]).filter(d=>{const t=nz(d.title),u=nz(x.t),a=nz(d.artist?.name);return(t==u||has(t,u)||has(u,t)&&t.length>4)&&(div||has(nz(x.a),a)||has(a,nz(a0)))}).sort((p,q)=>(nz(q.title)==nz(x.t))-(nz(p.title)==nz(x.t))||(q.record_type=='album')-(p.record_type=='album')).slice(0,3);if(c.length)break}
+  const R=[];for(const d of c){const f=await dz('album/'+d.id);if(f)R.push(`${f.release_date} « ${f.title} » (${f.record_type}, ${f.label||'?'})`)}
+  const y=iso(x);if(y&&R.some(r=>r.startsWith(y)))ok++;else out.push([w,x.a,x.t,y||'SANS DATE',R.join(' ; ')||'introuvable'].join(' | '));
+  $('p').textContent=`${++i}/${L.length} vérifiés`};
+ const Q=[...L];await Promise.all([0,1,2].map(async()=>{while(Q.length){await job(Q.shift());await wait(250)}}));
+ $('o').textContent=out.sort().join('\n');$('p').textContent=`TERMINÉ : ${L.length} albums, ${ok} dates confirmées, ${out.length} à regarder`})();
+}</script></body></html>
