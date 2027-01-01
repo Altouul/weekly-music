@@ -38,16 +38,17 @@ const nz=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLow
 const base=t=>t.split(/, (?:tome|volume|int[ée]grale|premi|anthologie)/i)[0],vol=t=>+(/(?:\btome|\bvolume|\bvol|\bt|int[ée]grale)[ .]*0*(\d+)/i.exec(t)||[])[1]||0;
 const nom=x=>nz(x.a.split(/,/)[0]).split(' ').pop();
 const ok=(x,t,a)=>{const b=nz(base(x.t)),n=nz(t),v=vol(x.t),w=vol(t);return (' '+n+' ').includes(' '+b+' ')&&(n.split(' ').length-b.split(' ').length<8)&&nz(a).includes(nom(x))&&(v==w||(!w&&v<2)||(!v&&w<2))};
-let C={};try{C=JSON.parse(localStorage.bdC||'{}')}catch{}
-const keep=()=>{try{localStorage.bdC=JSON.stringify(C)}catch{}};
+let C={};try{C=JSON.parse(localStorage.bdC2||'{}')}catch{}
+const keep=()=>{try{localStorage.bdC2=JSON.stringify(C)}catch{}};
 // Files d'attente : Apple accepte environ 20 recherches par minute
 const file=(ms,run)=>{const q=[];let on=0;const go=async()=>{if(on)return;on=1;while(q.length){const j=q.shift();let r=null;try{r=await run(j.q)}catch{}j.f(r);await new Promise(z=>setTimeout(z,ms))}on=0};return v=>new Promise(f=>{q.push({q:v,f});go()})};
-const OL=file(350,async q=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);try{const r=await fetch('https://openlibrary.org/search.json?limit=8&fields=title,author_name,cover_i&q='+encodeURIComponent(q),{signal:c.signal});return r.ok?await r.json():null}finally{clearTimeout(t)}});
+const OL=file(350,async q=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);try{const r=await fetch('https://openlibrary.org/search.json?limit=8&fields=title,author_name,cover_i,language&q='+encodeURIComponent(q),{signal:c.signal});return r.ok?await r.json():null}finally{clearTimeout(t)}});
 let n=0;const AP=file(3100,q=>new Promise(f=>{const cb='ap'+n++,s=document.createElement('script'),end=r=>{clearTimeout(t);window[cb]=()=>{};s.remove();f(r)},t=setTimeout(()=>end(null),8000);window[cb]=end;s.onerror=()=>end(null);s.src='https://itunes.apple.com/search?media=ebook&country=FR&limit=15&callback='+cb+'&term='+encodeURIComponent(q);document.head.append(s)}));
 async function cover(x){const id=x.a+'|'+x.t,c=C[id];if(x.img)return;if(c?.u){x.img=c.u;return}if(c&&Date.now()-c.d<3*864e5)return;
- const q=base(x.t)+' '+nom(x),o=await OL(q),h=(o?.docs||[]).find(d=>d.cover_i&&ok(x,d.title,(d.author_name||[]).join(' ')));let u=h&&`https://covers.openlibrary.org/b/id/${+h.cover_i}-L.jpg`,a=1;
- if(!u){a=await AP(q);const k=(a?.results||[]).find(d=>d.artworkUrl100&&ok(x,d.trackName,d.artistName));u=k&&k.artworkUrl100.replace(/\d+x\d+bb/,'600x600bb')}
+ const q=base(x.t)+' '+nom(x),o=await OL(q),h=(o?.docs||[]).find(d=>d.cover_i&&(!vol(x.t)||(d.language||[]).includes('fre'))&&ok(x,d.title,(d.author_name||[]).join(' ')));let u=h&&`https://covers.openlibrary.org/b/id/${+h.cover_i}-L.jpg`,a=1;
+ if(!u){a=await AP(q);const k=(a?.results||[]).find(d=>d.artworkUrl100&&ok(x,d.trackName,d.artistName));u=k&&k.artworkUrl100.replace(/\d+x\d+bb/,'600x600bb');if(u&&await plat(u))u=''}
  if(https(u)){x.img=u;C[id]={u}}else if(o&&a)C[id]={d:Date.now()};keep()}
+const plat=u=>new Promise(f=>{const i=new Image();i.crossOrigin='anonymous';i.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=24;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(i,0,0,24,24);const d=g.getImageData(0,0,24,24).data,m={};let b=0;for(let k=0;k<d.length;k+=4){const q=[d[k]>>3,d[k+1]>>3,d[k+2]>>3].join();b=Math.max(b,m[q]=(m[q]||0)+1)}f(b>576*.72)}catch{f(false)}};i.onerror=()=>f(false);i.src=u});
 const art=x=>x.img?`<img src="${e(x.img)}" alt="Couverture de ${e(x.t)}">`:`<span>${e(x.t)}</span>`;
 let A=[],f='';
 const io=new IntersectionObserver(es=>es.forEach(o=>{if(!o.isIntersecting)return;io.unobserve(o.target);const x=A[o.target.dataset.i];cover(x).then(()=>{if(x.img)document.querySelectorAll(`[data-i="${A.indexOf(x)}"] .c`).forEach(c=>c.innerHTML=art(x))})}),{rootMargin:'200px'});
