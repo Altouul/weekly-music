@@ -37,9 +37,9 @@ const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'
 const nz=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const base=t=>t.split(/, (?:tome|volume|int[ée]grale|premi|anthologie)/i)[0],vol=t=>+(/(?:\btome|\bvolume|\bvol|\bt|int[ée]grale)[ .]*0*(\d+)/i.exec(t)||[])[1]||0;
 const nom=x=>nz(x.a.split(/,/)[0]).split(' ').pop();
-const ok=(x,t,a)=>{const b=nz(base(x.t)),n=nz(t),v=vol(x.t),w=vol(t);return (' '+n+' ').includes(' '+b+' ')&&(n.split(' ').length-b.split(' ').length<8)&&nz(a).includes(nom(x))&&(v==w||(!w&&v<2)||(!v&&w<2))};
-let C={};try{C=JSON.parse(localStorage.bdC2||'{}')}catch{}
-const keep=()=>{try{localStorage.bdC2=JSON.stringify(C)}catch{}};
+const ok=(x,t,a)=>{const b=nz(base(x.t)),n=nz(t),v=vol(x.t),w=vol(t);return !(/tome/i.test(x.t)&&/\bvol(ume|\.)/i.test(t))&&(' '+n+' ').includes(' '+b+' ')&&(n.split(' ').length-b.split(' ').length<8)&&nz(a).includes(nom(x))&&(v==w||(!w&&v<2)||(!v&&w<2))};
+let C={};try{C=JSON.parse(localStorage.bdC3||'{}')}catch{}
+const keep=()=>{try{localStorage.bdC3=JSON.stringify(C)}catch{}};
 // Files d'attente : Apple accepte environ 20 recherches par minute
 const file=(ms,run)=>{const q=[];let on=0;const go=async()=>{if(on)return;on=1;while(q.length){const j=q.shift();let r=null;try{r=await run(j.q)}catch{}j.f(r);await new Promise(z=>setTimeout(z,ms))}on=0};return v=>new Promise(f=>{q.push({q:v,f});go()})};
 const OL=file(350,async q=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);try{const r=await fetch('https://openlibrary.org/search.json?limit=8&fields=title,author_name,cover_i,language&q='+encodeURIComponent(q),{signal:c.signal});return r.ok?await r.json():null}finally{clearTimeout(t)}});
