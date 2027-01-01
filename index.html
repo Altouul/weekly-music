@@ -24,9 +24,11 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margi
 #x{font:inherit;background:none;border:1px solid #141414;min-height:44px;padding:6px 18px;cursor:pointer;color:inherit}
 footer{padding:44px 0 60px;color:var(--soft);font-size:13px}
 @media(max-width:560px){.g{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.d{grid-template-columns:1fr;padding:18px}.d .c{max-width:220px}}
+.cc{display:grid;grid-template-columns:7.5em minmax(0,1.5fr) minmax(0,1fr);gap:2px 20px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline;text-decoration:none}.cc b{font-weight:400;font-size:18px;line-height:1.25}.cc time{font-style:italic;color:var(--acc)}.cc small{display:block;font-size:13px;color:var(--soft)}.cc:hover b{color:var(--acc)}
+@media(max-width:620px){.cc{grid-template-columns:5.5em minmax(0,1fr)}.cc span:last-child{grid-column:2}}
 </style></head><body>
 <header><h1>Altouul Weekly Music</h1><div class="t"><p id="note">Chargement…</p><select id="sem" aria-label="Semaine"></select></div></header>
-<main><div id="liste"></div><footer>Pochettes chargées depuis Deezer. Résumés écrits à partir des articles liés. Note sur 100 : moyenne de critiques, quand elle existe.</footer></main>
+<main><div id="liste"></div><div id="conc"></div><footer>Pochettes chargées depuis Deezer. Résumés écrits à partir des articles liés. Note sur 100 : moyenne de critiques, quand elle existe.</footer></main>
 <dialog id="dlg" aria-label="Fiche de l'album"></dialog>
 <script>{
 const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),https=u=>/^https:\/\//.test(u||'');
@@ -49,6 +51,8 @@ fetch('semaines.json',{cache:'no-cache'}).then(r=>r.json()).then(W=>{const show=
  $('liste').innerHTML=[['La sélection',0],['Très salués cette année',2],['Anciens disques et rééditions',1]].map(([h,o])=>{const l=A.filter(x=>x.o==o);return l.length?`<h2>${h}</h2><div class="g">${l.map(card).join('')}</div>`:''}).join('');
  document.querySelectorAll('.g button').forEach(b=>A[b.dataset.i].img||io.observe(b))};
  $('sem').innerHTML=W.map((w,i)=>`<option value="${i}">Semaine du ${e(w.nom)}</option>`).join('');$('sem').onchange=show;show()}).catch(()=>{$('note').textContent='La sélection n’a pas pu être chargée.'});
+fetch('concerts.json',{cache:'no-cache'}).then(r=>r.json()).then(c=>{const n=new Date(),t=[n.getFullYear(),n.getMonth()+1,n.getDate()].map(x=>String(x).padStart(2,'0')).join('-'),l=c.dates.filter(x=>x.j>=t);if(!l.length)return;
+ $('conc').innerHTML='<h2>En concert à Lyon et autour</h2>'+l.map(x=>{const[y,m,j]=x.j.split('-').map(Number);return `<a class="cc" href="${/^https:\/\//.test(x.u)?e(x.u):'#'}" target="_blank" rel="noopener"><time datetime="${e(x.j)}">${new Date(y,m-1,j).toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})}</time><span><b>${e(x.a)}</b>${x.s?`<small>${e(x.s)}</small>`:''}</span><span>${e(x.l)}${x.p?`<small>${e(x.p)}</small>`:''}</span></a>`}).join('')}).catch(()=>{});
 document.addEventListener('click',ev=>{const b=ev.target.closest('.g button');if(ev.target.id=='x'||ev.target==$('dlg'))return $('dlg').close();if(!b)return;const x=A[b.dataset.i],s=encodeURIComponent((x.a=='Artistes divers'?'':x.a+' ')+x.t);
  $('dlg').innerHTML=`<div class="d"><div><div class="c">${art(x)}</div></div><div><h3>${e(x.a)}</h3><em>${e(x.t)}</em><p>${e(x.r)}</p>${x.m.length?`<p><em>Pour commencer :</em> ${e(x.m.join(', '))}</p>`:''}<dl><dt>Style</dt><dd>${e(x.s)}</dd><dt>Label</dt><dd>${e(x.l)}</dd><dt>Date</dt><dd>${e(x.d)}</dd>${x.n?`<dt>Moyenne</dt><dd>${e(x.n)}</dd>`:''}<dt>Lire</dt><dd>${x.u.map(u=>L(u[1],u[0]+(u[2]?' : '+u[2]:''))).join('')}</dd><dt>Écouter</dt><dd>${L(x.dz||'https://www.deezer.com/search/'+s,'Deezer')}${L('https://bandcamp.com/search?item_type=a&q='+s,'Bandcamp')}${L('https://www.youtube.com/results?search_query='+s,'YouTube')}</dd><dt>Noter</dt><dd>${L(PERSO,'Mettre un pouce')}</dd></dl><button id="x">Fermer</button></div></div>`;$('dlg').showModal()});
 }</script></body></html>

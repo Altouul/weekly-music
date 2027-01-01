@@ -1,0 +1,245 @@
+{
+ "maj": "2027-01-01",
+ "dates": [
+  {
+   "j": "2027-01-07",
+   "a": "Acid Arab",
+   "l": "Transbordeur, Villeurbanne",
+   "s": "Électronique",
+   "p": "",
+   "u": "https://rocksound.fr/concerts/lyon/"
+  },
+  {
+   "j": "2027-01-08",
+   "a": "Morsure + Flat Mars Society + Matière Super",
+   "l": "BosKop, Lyon 7e",
+   "s": "",
+   "p": "Adhésion 3 € + prix libre",
+   "u": "https://agenda.villemorte.fr/event/morsure-x-flat-mars-society-x-matiere-super-en-direct-du-cosmos"
+  },
+  {
+   "j": "2027-01-08",
+   "a": "Max Lampin + Panic Beach + Mayo Solo",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "",
+   "p": "environ 7 €",
+   "u": "https://agenda.villemorte.fr/event/max-lampin-panic-beach-maya-solo"
+  },
+  {
+   "j": "2027-01-15",
+   "a": "Monde de Merde + Big Mouth",
+   "l": "Trokson, Lyon 1er",
+   "s": "Punk hardcore",
+   "p": "Gratuit",
+   "u": "https://agenda.villemorte.fr/event/monde-de-merde-punk-hardcore-orleans-big-mouth-punk-hardcore-lyondijon"
+  },
+  {
+   "j": "2027-01-16",
+   "a": "Leo Geller 4tet",
+   "l": "Hot Club, Lyon 1er",
+   "s": "Jazz",
+   "p": "13 à 20 €",
+   "u": "https://agenda.villemorte.fr/event/leo-geller-4tet-open-jazz-chaloupe-au-hot-club-de-lyon-samedi-16-janvier"
+  },
+  {
+   "j": "2027-01-16",
+   "a": "Smoking Pistols",
+   "l": "Trokson, Lyon 1er",
+   "s": "Garage, post-punk",
+   "p": "Une conso",
+   "u": "https://agenda.villemorte.fr/event/smoking-pistols-garage-post-punk-drome"
+  },
+  {
+   "j": "2027-01-20",
+   "a": "Low Rent Housing + Ayatollah",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "",
+   "p": "environ 6 €",
+   "u": "https://agenda.villemorte.fr/event/low-rent-housing-ayatollah"
+  },
+  {
+   "j": "2027-01-21",
+   "a": "Lovataraxx (vernissage Sacrés Caractères)",
+   "l": "Marché Gare, Lyon 2e",
+   "s": "",
+   "p": "Gratuit",
+   "u": "https://agenda.villemorte.fr/event/a-means-to-an-end-vernissage-expo-sacres-caracteres-x-concert-lovataraxx"
+  },
+  {
+   "j": "2027-01-22",
+   "a": "Sport",
+   "l": "Sonic, Lyon 5e",
+   "s": "",
+   "p": "12 à 13 €",
+   "u": "https://agenda.villemorte.fr/event/sport-premiere-partie"
+  },
+  {
+   "j": "2027-01-22",
+   "a": "Free Psychic Reading + René Danger + Electric Doom Synthesis + Rivière de Corps",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "",
+   "p": "",
+   "u": "https://agenda.villemorte.fr/event/free-psychic-reading-rene-danger-electric-doom-synthesis-riviere-de-corps"
+  },
+  {
+   "j": "2027-01-22",
+   "a": "Resolve + Silent Planet + Spleen",
+   "l": "Transbordeur, Villeurbanne",
+   "s": "Metalcore",
+   "p": "dès 29 €",
+   "u": "https://www.hardrockmag.fr/agenda-concerts-rock-metal/lyon/"
+  },
+  {
+   "j": "2027-01-28",
+   "a": "Vétuste",
+   "l": "Trokson, Lyon 1er",
+   "s": "Rock, noise",
+   "p": "Une conso",
+   "u": "https://agenda.villemorte.fr/event/vetuste-rock-noise-tours"
+  },
+  {
+   "j": "2027-01-29",
+   "a": "Nynn + Orliange + Travaux Pratiques + Blason",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "",
+   "p": "",
+   "u": "https://agenda.villemorte.fr/event/nynn-orliange-travaux-pratiques-blason"
+  },
+  {
+   "j": "2027-01-30",
+   "a": "armor&murmur + Cross Contact",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "",
+   "p": "",
+   "u": "https://agenda.villemorte.fr/event/armorandmurmur-cross-contact"
+  },
+  {
+   "j": "2027-01-31",
+   "a": "One Step Closer + Lore + Intense",
+   "l": "Rock n'Eat, Lyon 9e",
+   "s": "Hardcore mélodique",
+   "p": "Prix libre",
+   "u": "https://agenda.villemorte.fr/event/one-step-closer-melo-hardcore-usa-lore-intense"
+  },
+  {
+   "j": "2027-02-05",
+   "a": "Pythies + The Spitters",
+   "l": "Jack Jack, Bron",
+   "s": "Grunge, garage punk",
+   "p": "7 à 13 €",
+   "u": "https://agenda.villemorte.fr/event/the-spitters-pythies"
+  },
+  {
+   "j": "2027-02-12",
+   "a": "Medianoche + Le Renard + Michaël Grébil Liberg, courts expépunk",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "Expérimental, punk",
+   "p": "",
+   "u": "https://agenda.villemorte.fr/event/courts-expepunk-de-yves-marie-mahe-medianoche-le-renard-michael-grebil-liberg"
+  },
+  {
+   "j": "2027-02-12",
+   "a": "And Also the Trees + Catherine Graindorge",
+   "l": "Marché Gare, Lyon 2e",
+   "s": "Post-punk",
+   "p": "",
+   "u": "https://marchegare.fr/agenda/and-also-the-trees"
+  },
+  {
+   "j": "2027-02-16",
+   "a": "Cardiel + Cold Stress + Barimore + 23 and Beyond the Infinite",
+   "l": "Rock n'Eat, Lyon 9e",
+   "s": "Fuzz, noise",
+   "p": "Prix libre",
+   "u": "https://agenda.villemorte.fr/event/cardiel-fuzz-noise-mexico-cold-stress-barimore-23-and-beyond-the-infinite"
+  },
+  {
+   "j": "2027-02-20",
+   "a": "Balladur + Générique Mardi + Amlou",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "",
+   "p": "",
+   "u": "https://agenda.villemorte.fr/event/balladur-generique-mardi-amlou"
+  },
+  {
+   "j": "2027-02-26",
+   "a": "Devon Rexi + Nora Sigue + Refus d'obtempérer + Daya",
+   "l": "Grrrnd Zero, Vaulx-en-Velin",
+   "s": "",
+   "p": "",
+   "u": "https://agenda.villemorte.fr/event/devon-rexi-nora-sigue-refus-dobtemperer-daya"
+  },
+  {
+   "j": "2027-02-26",
+   "a": "Los Bitchos + Sinkane",
+   "l": "Épicerie Moderne, Feyzin",
+   "s": "Rock psyché",
+   "p": "",
+   "u": "https://epiceriemoderne.com/agenda/2027-02-26-los-bitchos"
+  },
+  {
+   "j": "2027-02-27",
+   "a": "Nelick",
+   "l": "Marché Gare, Lyon 2e",
+   "s": "Rap",
+   "p": "",
+   "u": "https://marchegare.fr/agenda/nelick"
+  },
+  {
+   "j": "2027-03-05",
+   "a": "Pamela",
+   "l": "Marché Gare, Lyon 2e",
+   "s": "Électro, post-punk",
+   "p": "",
+   "u": "https://marchegare.fr/agenda/pamela"
+  },
+  {
+   "j": "2027-03-08",
+   "a": "No Turning Back + Dagger Threat + Peace of Mind + Curselifter",
+   "l": "Rock n'Eat, Lyon 9e",
+   "s": "Hardcore",
+   "p": "17 à 20 €",
+   "u": "https://agenda.villemorte.fr/event/no-turning-back-dagger-threat-peace-of-mind-curselifter"
+  },
+  {
+   "j": "2027-03-11",
+   "a": "MØL",
+   "l": "Rock n'Eat, Lyon 9e",
+   "s": "Blackgaze",
+   "p": "",
+   "u": "https://www.hardrockmag.fr/agenda-concerts-rock-metal/lyon/"
+  },
+  {
+   "j": "2027-03-13",
+   "a": "Fat Dog",
+   "l": "Épicerie Moderne, Feyzin",
+   "s": "Électro, punk",
+   "p": "",
+   "u": "https://epiceriemoderne.com/agenda/2027-03-13-fat-dog"
+  },
+  {
+   "j": "2027-03-16",
+   "a": "Carpenter Brut",
+   "l": "Fiducial Astéria, Décines",
+   "s": "Synthwave, metal",
+   "p": "",
+   "u": "https://www.hardrockmag.fr/agenda-concerts-rock-metal/lyon/"
+  },
+  {
+   "j": "2027-04-01",
+   "a": "Emma Ruth Rundle",
+   "l": "Épicerie Moderne, Feyzin",
+   "s": "Folk sombre",
+   "p": "",
+   "u": "https://epiceriemoderne.com/agenda/2027-04-01-emma-ruth-rundle"
+  },
+  {
+   "j": "2027-05-05",
+   "a": "Nuits sonores, du 5 au 9 mai",
+   "l": "Les Grandes Locos et autres lieux",
+   "s": "Électronique, festival",
+   "p": "",
+   "u": "https://nuits-sonores.com/en/venues"
+  }
+ ]
+}
