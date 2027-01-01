@@ -13,6 +13,16 @@
   },
   {
    "g": "expo",
+   "j": "2026-04-10",
+   "f": "2027-04-30",
+   "t": "Jean Couty : voyage en Italie",
+   "l": "Musée Jean-Couty, Lyon 9e",
+   "s": "Le peintre lyonnais, quai de Saône.",
+   "p": "4 à 6 €",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/jean-couty-voyage-en-italie"
+  },
+  {
+   "g": "expo",
    "j": "2026-07-23",
    "f": "2027-02-17",
    "t": "Le Rhône et la Saône vus par les artistes",
@@ -53,6 +63,36 @@
   },
   {
    "g": "expo",
+   "j": "2026-09-19",
+   "f": "2027-01-03",
+   "t": "AiRT de famille",
+   "l": "Centre d'échanges de Perrache, Lyon 2e",
+   "s": "Derniers jours.",
+   "p": "Gratuit",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/airt-de-famille"
+  },
+  {
+   "g": "gal",
+   "j": "2026-09-19",
+   "f": "2027-01-16",
+   "t": "Des faits comme défis",
+   "l": "Fondation Bullukian, Lyon 2e",
+   "s": "Quatorze artistes et la défense du vivant. Prolongée ; rouvre le 5 janvier.",
+   "p": "Gratuit",
+   "u": "https://www.bullukian.com/"
+  },
+  {
+   "g": "expo",
+   "j": "2026-10-02",
+   "f": "2027-06-06",
+   "t": "Passé antérieur : voir au-delà des vestiges",
+   "l": "Lugdunum, Lyon 5e",
+   "s": "Au musée des théâtres romains de Fourvière.",
+   "p": "7 €, réduit 4,50 €",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/passe-anterieur-voir-au-dela-des-vestiges2"
+  },
+  {
+   "g": "expo",
    "j": "2026-10-15",
    "f": "2027-04-15",
    "t": "Théâtres romains, photos",
@@ -63,6 +103,56 @@
   },
   {
    "g": "expo",
+   "j": "2026-10-16",
+   "f": "2027-08-15",
+   "t": "Animal culte",
+   "l": "Musée des Confluences, Lyon 2e",
+   "s": "Grande exposition de la saison. Gratuite pour les moins de 18 ans.",
+   "p": "12 €, réduit 7 €",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/animal-culte"
+  },
+  {
+   "g": "gal",
+   "j": "2026-10-23",
+   "f": "2027-01-23",
+   "t": "Merlin Carpenter : North Circular",
+   "l": "La Salle de bains, Lyon 1er",
+   "s": "Commissaire : Benoît Lamy de La Chapelle.",
+   "p": "Gratuit",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "expo",
+   "j": "2026-11-03",
+   "f": "2027-02-27",
+   "t": "Dans l'œil : l'art contemporain de la BmL",
+   "l": "Bibliothèque de la Part-Dieu, Lyon 3e",
+   "s": "La collection méconnue de la bibliothèque municipale.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-118832-dans-l-oeil-collection-contemporaine-d-art-de-la-bml.html"
+  },
+  {
+   "g": "gal",
+   "j": "2026-11-05",
+   "f": "2027-01-09",
+   "t": "Fatma Hassona : L'œil de Gaza",
+   "l": "Le Bleu du Ciel, Lyon 1er",
+   "s": "Photographies du quotidien à Gaza sous les bombardements.",
+   "p": "Gratuit",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
+   "j": "2026-11-05",
+   "f": "2027-01-09",
+   "t": "Blaise Adilon : Fabricateur d'images",
+   "l": "Le Bleu du Ciel, Lyon 1er",
+   "s": "Plusieurs décennies de photographie, dont des portraits d'artistes.",
+   "p": "Gratuit",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
    "j": "2026-11-07",
    "f": "2027-01-30",
    "t": "Sillage",
@@ -70,6 +160,146 @@
    "s": "Chez une maison d'édition du Vieux Lyon.",
    "p": "",
    "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/sillage"
+  },
+  {
+   "g": "expo",
+   "j": "2026-11-07",
+   "f": "2027-03-07",
+   "t": "Ici, ailleurs, au-delà. L'artiste et le territoire",
+   "l": "Musée Paul-Dini, Villefranche-sur-Saône",
+   "s": "Avec une seconde exposition consacrée à Patrice Giorda.",
+   "p": "4 à 6 €",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
+   "j": "2026-11-13",
+   "f": "2027-01-23",
+   "t": "Nika Schmitt : Homing",
+   "l": "La BF15, Lyon 1er",
+   "s": "Du mercredi au samedi, de 14 h à 19 h.",
+   "p": "Gratuit",
+   "u": "https://labf15.org/en/"
+  },
+  {
+   "g": "gal",
+   "j": "2026-11-19",
+   "f": "2027-01-16",
+   "t": "Ester Paraskova : Man is a machine",
+   "l": "Galerie Masurel, Lyon 2e",
+   "s": "Galerie de la rue Auguste-Comte.",
+   "p": "Gratuit",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
+   "j": "2026-11-20",
+   "f": "2027-01-29",
+   "t": "Charlotte Van Kemmel : Le géant et le vide",
+   "l": "Galerie Tator, Lyon 7e",
+   "s": "Dessin et peinture, par une artiste aussi performeuse.",
+   "p": "Gratuit",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
+   "j": "2026-11-21",
+   "f": "2027-01-30",
+   "t": "La Manif, collectif Blast Art",
+   "l": "Lyon 9e",
+   "s": "Près de 120 artistes : art urbain et jouets autour de la manifestation.",
+   "p": "",
+   "u": "https://www.lyon.fr/evenement/exposition/la-manif-collectif-blast-art"
+  },
+  {
+   "g": "gal",
+   "j": "2026-11-28",
+   "f": "2027-02-06",
+   "t": "Jeanne Chopy : Home sweat",
+   "l": "L'attrape-couleurs, Lyon 9e",
+   "s": "Un salon carrelé de blanc où les objets familiers se déforment. Dans la tour panoramique de la Duchère.",
+   "p": "Gratuit",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
+   "j": "2026-12-03",
+   "f": "2027-01-16",
+   "t": "Temps additionnel",
+   "l": "Galerie Valérie Eymeric, Lyon 2e",
+   "s": "Quatre photographes qui détournent les techniques de la photo.",
+   "p": "Gratuit",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
+   "j": "2026-12-11",
+   "f": "2027-02-13",
+   "t": "Hillary Benkemoun Korkut : Dans ma boîte à dents",
+   "l": "KOMMET, Lyon 3e",
+   "s": "Objets détournés, entre meuble et fête foraine, autour de la bouche. Du mercredi au samedi, de 14 h à 18 h.",
+   "p": "Gratuit",
+   "u": "https://www.lyon.fr/node/952771"
+  },
+  {
+   "g": "expo",
+   "j": "2026-12-18",
+   "f": "2028-10-22",
+   "t": "Papillons",
+   "l": "Musée des Confluences, Lyon 2e",
+   "s": "Jusqu'en octobre 2028.",
+   "p": "12 €, réduit 7 €",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/papillons"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-01",
+   "f": "2027-01-16",
+   "t": "Ekis",
+   "l": "Spacejunk, Lyon 1er",
+   "s": "Dans le lieu lyonnais du street art et du lowbrow.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119685-ekis.html"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-01",
+   "f": "2027-01-19",
+   "t": "Rétrospectives Rossellini et Lautner",
+   "l": "Institut Lumière, Lyon 8e",
+   "s": "Les deux cycles durent depuis novembre.",
+   "p": "",
+   "u": "https://www.institut-lumiere.org/programmation"
+  },
+  {
+   "g": "expo",
+   "j": "2027-01-01",
+   "f": "2027-01-23",
+   "t": "Georges Vermard, les glorieuses années d'un photographe",
+   "l": "Bibliothèque de la Part-Dieu, Lyon 3e",
+   "s": "Rétrospective d'un photographe de la presse lyonnaise.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-118831-georges-vermard-les-glorieuses-annees-d-un-photographe.html"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-01",
+   "f": "2027-01-30",
+   "t": "Christine Crozat",
+   "l": "Galerie Françoise Besson, Lyon 1er",
+   "s": "Dans les pentes. Aussi à voir : Géraldine Kosiak et Yveline Loiseur.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-109784-christine-crozat.html"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-01",
+   "f": "2027-02-06",
+   "t": "David Meskhi",
+   "l": "Ceysson & Bénétière, Lyon 1er",
+   "s": "Galerie de la rue Longue.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119777-david-meskhi.html"
   },
   {
    "g": "broc",
@@ -82,27 +312,87 @@
    "u": "https://brocabrac.fr/69/lyon/janvier/"
   },
   {
+   "g": "broc",
+   "j": "2027-01-03",
+   "f": "2027-01-03",
+   "t": "Marché aux livres, BD et disques",
+   "l": "Place Raspail, Lyon 7e",
+   "s": "À partir de 8 h. Un autre marché, avec des vinyles, a lieu le même jour place Jean-Macé.",
+   "p": "Gratuit",
+   "u": "https://vide-greniers.org/evenements/Rhone"
+  },
+  {
    "g": "expo",
    "j": "2027-01-04",
    "f": "2027-01-30",
    "t": "Arch'ivres en Turakie",
    "l": "Archives municipales, Lyon 2e",
    "s": "L'univers du Turak Théâtre aux Archives.",
-   "p": "",
+   "p": "Gratuit",
    "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/arch-ivres-en-turakie"
   },
   {
-   "g": "expo",
+   "g": "cine",
+   "j": "2027-01-05",
+   "f": "2027-01-05",
+   "t": "La Troisième nuit, avant-première",
+   "l": "Comoedia, Lyon 7e",
+   "s": "En présence de Daniel Auteuil. À 20 h 45.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/89857-la-troisieme-nuit/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-05",
+   "f": "2027-01-05",
+   "t": "Projection-débat : La dette, une spirale infernale ?",
+   "l": "Aquarium ciné-café, Lyon 4e",
+   "s": "Ciné-club associatif de la Croix-Rousse. À 20 h 30.",
+   "p": "Gratuit",
+   "u": "https://oazis.app/sorties/lyon/janvier-2027"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-06",
+   "f": "2027-01-12",
+   "t": "Les Saisons Hanabi",
+   "l": "Comoedia, Lyon 7e",
+   "s": "Sept films japonais inédits en France, en avant-première.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/89864-les-saisons-hanabi-2027/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-07",
+   "f": "2027-01-07",
+   "t": "Cœur secret",
+   "l": "Comoedia, Lyon 7e",
+   "s": "En présence du réalisateur Tom Fontenille. À 20 h 30.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/87769-coeur-secret/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-07",
+   "f": "2027-01-07",
+   "t": "Rencontre avec Juan Antonio Bayona",
+   "l": "Institut Lumière, Lyon 8e",
+   "s": "Projections et rencontre avec le cinéaste espagnol.",
+   "p": "",
+   "u": "https://www.institut-lumiere.org/invitation-a-juan-antonio-bayona"
+  },
+  {
+   "g": "gal",
    "j": "2027-01-07",
    "f": "2027-01-17",
    "t": "L'Hivernal de Lyon",
    "l": "18-20 quai de Bondy, Lyon 5e",
    "s": "Salon de l'Association régionale des arts.",
-   "p": "",
+   "p": "Gratuit",
    "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/l-hivernal-de-lyon"
   },
   {
-   "g": "expo",
+   "g": "gal",
    "j": "2027-01-07",
    "f": "2027-01-25",
    "t": "Étrange étranger, exposition collective",
@@ -110,6 +400,246 @@
    "s": "Petite galerie associative de la Guillotière. Vernissage le 7 janvier de 19 h à 22 h.",
    "p": "",
    "u": "https://www.agenda-des-sorties.com/detail.php?id=350543"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-08",
+   "f": "2027-01-14",
+   "t": "Valve manœuvre",
+   "l": "Théâtre de l'Élysée, Lyon 7e",
+   "s": "Performance.",
+   "p": "",
+   "u": "https://69.agendaculturel.fr/danse/lyon/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-09",
+   "f": "2027-01-09",
+   "t": "Only Nanarland 3",
+   "l": "Comoedia, Lyon 7e",
+   "s": "Soirée nanars. À 18 h 45.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/88043-only-nanarland-3/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-13",
+   "f": "2027-01-13",
+   "t": "Rencontre avec Yolande Moreau",
+   "l": "Institut Lumière, Lyon 8e",
+   "s": "Quand la mer monte, avec aussi Gilles Porte. À 16 h.",
+   "p": "",
+   "u": "https://www.institut-lumiere.org/"
+  },
+  {
+   "g": "renc",
+   "j": "2027-01-13",
+   "f": "2027-01-13",
+   "t": "Savoirs de la rue et culture politique",
+   "l": "La Filature, Villeurbanne",
+   "s": "Table ronde avec le chercheur Ulysse Rabaté, à 19 h.",
+   "p": "Gratuit",
+   "u": "https://www.rue89lyon.fr/2027/01/01/sorties-lyon-10-bons-plans-janvier/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-13",
+   "f": "2027-02-26",
+   "t": "Encore et en corps, et Déambulles",
+   "l": "La Ferme du Vinatier, Bron",
+   "s": "Deux expositions dans le lieu culturel de l'hôpital du Vinatier.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119771-encore-et-en-corps.html"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-14",
+   "f": "2027-01-14",
+   "t": "Un détour par Diane, avant-première",
+   "l": "Comoedia, Lyon 7e",
+   "s": "En présence de la coréalisatrice Ann Sirot. À 20 h 30.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/90501-un-detour-par-diane/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-14",
+   "f": "2027-01-16",
+   "t": "Azur et Asmar en ciné-concert",
+   "l": "Auditorium, Lyon 3e",
+   "s": "Le film avec l'orchestre en direct.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/cine/azur-et-asmar-en-cine-concert"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-14",
+   "f": "2027-01-17",
+   "t": "Festival Drôlement Bien",
+   "l": "Dix salles, Lyon et métropole",
+   "s": "Première édition de ce festival d'humour : 38 spectacles.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/que-faire-a-lyon-en-janvier"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-14",
+   "f": "2027-01-30",
+   "t": "Zone d'attente, de Macha Makeïeff",
+   "l": "TNP, Villeurbanne",
+   "s": "Théâtre, à 20 h.",
+   "p": "15 à 30 €",
+   "u": "https://tribunedelyon.fr/sorties/selection-spectacles-concerts-lyon-janvier-2027/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-14",
+   "f": "2027-02-27",
+   "t": "Déchirer le voile",
+   "l": "Galerie L'Œil écoute, Lyon 5e",
+   "s": "Galerie du Vieux Lyon, quai Romain-Rolland.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119956-dechirer-le-voile.html"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-14",
+   "f": "2027-04-10",
+   "t": "Karim Kal : Constat d'état",
+   "l": "Centre d'art Madeleine-Lambert, Vénissieux",
+   "s": "Photographies de très grand format. Vernissage le 13 janvier à 18 h 30.",
+   "p": "",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-14",
+   "f": "2027-04-10",
+   "t": "Léonore Chastagner : Au clair de lune, on apporte une lettre",
+   "l": "Centre d'art Madeleine-Lambert, Vénissieux",
+   "s": "Objets du quotidien modelés en terre, agrandis ou miniaturisés. Même vernissage.",
+   "p": "",
+   "u": "https://adele-lyon.fr/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-15",
+   "f": "2027-01-15",
+   "t": "Courts-métrages et drag-show",
+   "l": "Aquarium ciné-café, Lyon 4e",
+   "s": "Adhésion de 4 € à la première venue.",
+   "p": "8 à 10 €",
+   "u": "https://www.helloasso.com/associations/aquarium-cine-cafe"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-15",
+   "f": "2027-01-19",
+   "t": "Mutoscope",
+   "l": "Comoedia, Lyon 7e",
+   "s": "Festival de courts-métrages.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/90987-mutoscope-2027/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-15",
+   "f": "2027-03-26",
+   "t": "A means to an end",
+   "l": "Marché Gare, Lyon 2e",
+   "s": "Vernissage le 21 janvier avec un concert de Lovataraxx.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119866-a-means-to-an-end.html"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-16",
+   "f": "2027-01-16",
+   "t": "Nuit Body Horror",
+   "l": "Institut Lumière, Lyon 8e",
+   "s": "Nuit de films, à partir de 20 h 30.",
+   "p": "",
+   "u": "https://www.institut-lumiere.org/"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-16",
+   "f": "2027-02-06",
+   "t": "Festival Seul-Tou",
+   "l": "Théâtre de l'Élysée, Lyon 7e",
+   "s": "Quatrième édition du festival de seuls en scène.",
+   "p": "11 à 17 €, 25 € les trois",
+   "u": "https://tribunedelyon.fr/sorties/selection-spectacles-concerts-lyon-janvier-2027/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-16",
+   "f": "2027-02-11",
+   "t": "Les couleurs de Sylla",
+   "l": "La Médiane, Lyon 3e",
+   "s": "Tableaux sur le déracinement. Vernissage le 16 janvier à 18 h, avec DJ set.",
+   "p": "Gratuit",
+   "u": "https://www.rue89lyon.fr/2027/01/01/sorties-lyon-10-bons-plans-janvier/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-16",
+   "f": "2027-03-13",
+   "t": "Bastien Bürcher",
+   "l": "Autour de l'image, Lyon 2e",
+   "s": "Galerie et atelier d'encadrement.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-118329-bastien-burcher.html"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-18",
+   "f": "2027-01-24",
+   "t": "Un poing c'est court",
+   "l": "Vaulx-en-Velin",
+   "s": "Festival du film court francophone.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/cine/festival-du-film-court-francophone-un-poing-c-est-court"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-20",
+   "f": "2027-01-23",
+   "t": "Cloud Gate Dance Theatre : All Ears",
+   "l": "Maison de la danse, Lyon 8e",
+   "s": "La grande compagnie de danse contemporaine de Taïwan.",
+   "p": "20 à 50 €",
+   "u": "https://tribunedelyon.fr/sorties/selection-spectacles-concerts-lyon-janvier-2027/"
+  },
+  {
+   "g": "renc",
+   "j": "2027-01-20",
+   "f": "2027-01-24",
+   "t": "Nuits de la lecture",
+   "l": "Bibliothèques municipales, Lyon",
+   "s": "Une vingtaine de rendez-vous sur l'enfance dans la littérature.",
+   "p": "Gratuit",
+   "u": "https://www.rue89lyon.fr/2027/01/01/sorties-lyon-10-bons-plans-janvier/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-20",
+   "f": "2027-01-26",
+   "t": "Festival Cinéma Télérama",
+   "l": "Comoedia, Lyon 7e",
+   "s": "Seize des meilleurs films de 2026 et six avant-premières.",
+   "p": "4 €",
+   "u": "https://www.cinema-comoedia.com/events/90761-festival-cinema-telerama-2027/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-21",
+   "f": "2027-02-27",
+   "t": "Jade Fenu",
+   "l": "Galerie Valérie Eymeric, Lyon 2e",
+   "s": "L'exposition suivante de la galerie.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-111942-jade-fenu.html"
   },
   {
    "g": "broc",
@@ -132,7 +662,7 @@
    "u": "https://agenda.villemorte.fr/event/proz-recit-dune-catabase-cie-et-maintenant-maud-peyrache"
   },
   {
-   "g": "scene",
+   "g": "cine",
    "j": "2027-01-26",
    "f": "2027-02-18",
    "t": "Les Bobines du sacré",
@@ -140,6 +670,16 @@
    "s": "Festival entre cinéma, sciences et religions.",
    "p": "",
    "u": "https://www.lyon.fr/evenement/conference/les-bobines-du-sacre"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-27",
+   "f": "2027-01-30",
+   "t": "Camille Boitel et Sève Bernard",
+   "l": "Théâtre de la Croix-Rousse, Lyon 4e",
+   "s": "Cirque, dès 9 ans. Le titre du spectacle est un simple trait.",
+   "p": "6 à 29 €",
+   "u": "https://tribunedelyon.fr/sorties/selection-spectacles-concerts-lyon-janvier-2027/"
   },
   {
    "g": "scene",
@@ -152,7 +692,7 @@
    "u": "https://agenda.villemorte.fr/event/la-veillee-contes-astronomiques-cie-petit-grabuge"
   },
   {
-   "g": "libre",
+   "g": "renc",
    "j": "2027-01-28",
    "f": "2027-01-28",
    "t": "Souvenirs, micro ouvert slam, poésie et rap",
@@ -162,7 +702,17 @@
    "u": "https://agenda.villemorte.fr/event/souvenirs-micro-ouvert-slam-poesie-and-rap-en-musique-live"
   },
   {
-   "g": "scene",
+   "g": "renc",
+   "j": "2027-01-28",
+   "f": "2027-01-28",
+   "t": "Info locale et élection présidentielle",
+   "l": "Hôtel 71, Lyon 2e",
+   "s": "Table ronde sur la presse locale, à 18 h 30. Sur réservation.",
+   "p": "Gratuit",
+   "u": "https://www.rue89lyon.fr/2027/01/01/sorties-lyon-10-bons-plans-janvier/"
+  },
+  {
+   "g": "cine",
    "j": "2027-01-28",
    "f": "2027-02-01",
    "t": "Drôle d'endroit pour des rencontres",
@@ -170,6 +720,36 @@
    "s": "Festival de cinéma.",
    "p": "",
    "u": "https://www.visiterlyon.com/sortir/l-agenda/cine"
+  },
+  {
+   "g": "gal",
+   "j": "2027-01-28",
+   "f": "2027-04-09",
+   "t": "Elisa Lavergo",
+   "l": "Le Bleu du Ciel, Lyon 1er",
+   "s": "Photographie.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119868-elisa-lavergo.html"
+  },
+  {
+   "g": "cine",
+   "j": "2027-01-29",
+   "f": "2027-01-29",
+   "t": "La passion de la liberté",
+   "l": "Comoedia, Lyon 7e",
+   "s": "Une histoire populaire de la Grèce, avec Yannis Youlountas. À 20 h 30.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/89981-la-passion-de-la-liberte-une-histoire-populaire-de-la-grece/"
+  },
+  {
+   "g": "renc",
+   "j": "2027-01-29",
+   "f": "2027-01-29",
+   "t": "Nuit des conservatoires",
+   "l": "Conservatoire de Lyon, Lyon 5e",
+   "s": "Déambulation en musique et en danse, à partir de 18 h. Sur réservation.",
+   "p": "Gratuit",
+   "u": "https://www.rue89lyon.fr/2027/01/01/sorties-lyon-10-bons-plans-janvier/"
   },
   {
    "g": "broc",
@@ -222,6 +802,26 @@
    "u": "https://www.visiterlyon.com/sortir/l-agenda/tous-les-evenements?insee=69382&page=4"
   },
   {
+   "g": "cine",
+   "j": "2027-02-04",
+   "f": "2027-02-07",
+   "t": "Sport, Littérature et Cinéma",
+   "l": "Institut Lumière, Lyon 8e",
+   "s": "14e édition : projections, débats et rencontres.",
+   "p": "",
+   "u": "https://www.institut-lumiere.org/"
+  },
+  {
+   "g": "expo",
+   "j": "2027-02-05",
+   "f": "2027-05-23",
+   "t": "Le temps nous le dira",
+   "l": "IAC, Villeurbanne",
+   "s": "La collection de l'Institut d'art contemporain. Vernissage le 4 février à 18 h 30.",
+   "p": "4 à 15 €",
+   "u": "https://i-ac.eu/"
+  },
+  {
    "g": "broc",
    "j": "2027-02-06",
    "f": "2027-02-07",
@@ -230,6 +830,26 @@
    "s": "Vide-grenier à une trentaine de kilomètres.",
    "p": "",
    "u": "https://brocabrac.fr/69/villeurbanne/fevrier/"
+  },
+  {
+   "g": "gal",
+   "j": "2027-02-06",
+   "f": "2027-04-30",
+   "t": "Particules fines",
+   "l": "La BF15, Lyon 1er",
+   "s": "Onze artistes autour de l'invisible : poussière, air, brume. Vernissage le 5 février à 18 h.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119958-particules-fines.html"
+  },
+  {
+   "g": "cine",
+   "j": "2027-02-09",
+   "f": "2027-02-09",
+   "t": "Plus de bruit ! Mano Negra, avant-première",
+   "l": "Comoedia, Lyon 7e",
+   "s": "Documentaire, en présence de David Dufresne. À 20 h.",
+   "p": "",
+   "u": "https://www.cinema-comoedia.com/events/91992-plus-de-bruit-mano-negra/"
   },
   {
    "g": "bebe",
@@ -252,7 +872,7 @@
    "u": "https://www.visiterlyon.com/sortir/l-agenda/brocantes-et-vide-greniers/deballage-international"
   },
   {
-   "g": "libre",
+   "g": "cine",
    "j": "2027-02-12",
    "f": "2027-02-12",
    "t": "Lemmy Kilmister, le documentaire",
@@ -282,6 +902,16 @@
    "u": "https://vide-greniers.org/evenements/Villeurbanne-69/F%C3%A9vrier"
   },
   {
+   "g": "expo",
+   "j": "2027-02-13",
+   "f": "2027-07-25",
+   "t": "Fil en scène",
+   "l": "Fort de Vaise, Lyon 9e",
+   "s": "Art contemporain et héritage textile, à la Fondation Renaud.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119960-fil-en-scene-art-contemporain-et-heritage-textile.html"
+  },
+  {
    "g": "broc",
    "j": "2027-02-14",
    "f": "2027-02-14",
@@ -292,7 +922,27 @@
    "u": "https://brocabrac.fr/69/lyon/fevrier/"
   },
   {
-   "g": "libre",
+   "g": "gal",
+   "j": "2027-02-19",
+   "f": "2027-04-23",
+   "t": "Raphaëlle Sabattié",
+   "l": "Galerie Tator, Lyon 7e",
+   "s": "L'exposition suivante de la galerie.",
+   "p": "Gratuit",
+   "u": "https://www.petit-bulletin.fr/agenda/evenement-119961-raphaelle-sabattie.html"
+  },
+  {
+   "g": "broc",
+   "j": "2027-02-21",
+   "f": "2027-02-21",
+   "t": "Marché aux livres, BD et disques",
+   "l": "Place Raspail, Lyon 7e",
+   "s": "Rendez-vous régulier des bouquinistes et des disquaires.",
+   "p": "",
+   "u": "https://brocante.io/localisation/auvergne-rhone-alpes/rhone-69/lyon/"
+  },
+  {
+   "g": "gal",
    "j": "2027-02-26",
    "f": "2027-02-26",
    "t": "Laida Lertxundi, vernissage",
@@ -302,7 +952,47 @@
    "u": "https://agenda.villemorte.fr/event/exposition-personnelle-de-laida-lertxundi-vernissage-exposition-du-26022027-au-17042027"
   },
   {
-   "g": "libre",
+   "g": "expo",
+   "j": "2027-02-26",
+   "f": "2027-07-18",
+   "t": "Sophie Ristelhueber : No Way!",
+   "l": "Musée d'art contemporain, Lyon 6e",
+   "s": "Grande exposition de la photographe au macLYON.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/exposition-de-sophie-ristelhueber-no-way"
+  },
+  {
+   "g": "expo",
+   "j": "2027-02-26",
+   "f": "2027-07-18",
+   "t": "Alchimies photographiques",
+   "l": "Musée d'art contemporain, Lyon 6e",
+   "s": "En même temps que Sophie Ristelhueber.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/alchimies-photographiques"
+  },
+  {
+   "g": "broc",
+   "j": "2027-02-27",
+   "f": "2027-02-27",
+   "t": "Marché aux livres spécial BD",
+   "l": "Place Édouard-Commette, Lyon 5e",
+   "s": "Dans le Vieux Lyon.",
+   "p": "",
+   "u": "https://brocante.io/localisation/auvergne-rhone-alpes/rhone-69/lyon/"
+  },
+  {
+   "g": "cine",
+   "j": "2027-03-03",
+   "f": "2027-03-11",
+   "t": "Festival Écrans Mixtes",
+   "l": "Lyon et métropole",
+   "s": "Cinéma LGBTQIA+ : 100 séances dans 30 lieux. Ciné-concert Salomé le 6 mars à l'Auditorium.",
+   "p": "",
+   "u": "https://www.festival-em.org/"
+  },
+  {
+   "g": "cine",
    "j": "2027-03-09",
    "f": "2027-03-09",
    "t": "Becoming Led Zeppelin, le documentaire",
@@ -312,7 +1002,7 @@
    "u": "https://agenda.villemorte.fr/event/rockumentaire-becoming-led-zeppelin"
   },
   {
-   "g": "scene",
+   "g": "cine",
    "j": "2027-03-18",
    "f": "2027-03-20",
    "t": "Là-haut en ciné-concert",
@@ -322,7 +1012,17 @@
    "u": "https://www.visiterlyon.com/sortir/l-agenda/cine"
   },
   {
-   "g": "scene",
+   "g": "cine",
+   "j": "2027-03-30",
+   "f": "2027-04-04",
+   "t": "Caravane des cinémas d'Afrique",
+   "l": "Sainte-Foy-lès-Lyon",
+   "s": "Festival.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/cine/caravane-des-cinemas-d-afrique"
+  },
+  {
+   "g": "renc",
    "j": "2027-04-02",
    "f": "2027-04-04",
    "t": "Quais du Polar",
@@ -340,6 +1040,16 @@
    "s": "L'un des vide-greniers emblématiques de la ville.",
    "p": "",
    "u": "https://www.visiterlyon.com/sortir/l-agenda/brocantes-et-vide-greniers/vide-grenier-des-dragons"
+  },
+  {
+   "g": "renc",
+   "j": "2027-06-11",
+   "f": "2027-06-13",
+   "t": "Lyon BD Festival",
+   "l": "Hôtel de Ville, Lyon 1er",
+   "s": "Dédicaces, expositions et rencontres avec près de 300 auteurs.",
+   "p": "",
+   "u": "https://www.jds.fr/lyon/manifestations/festival/lyon-bd-festival-170543_A"
   }
  ]
 }
