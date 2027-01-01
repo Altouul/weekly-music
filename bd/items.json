@@ -1,127 +1,23 @@
 {
  "maj": "2027-01-01",
- "note": "Les sorties de janvier et les livres de 2026 à rattraper avant Angoulême, du 28 au 31 janvier.",
+ "note": "Semaine calme en librairie : les sorties reprennent le 6 janvier, avec deux premières critiques favorables chez Planète BD. En attendant, les meilleurs albums de 2026 selon BoDoï rejoignent la liste à rattraper.",
  "items": [
   {
    "g": "jan",
    "k": "bd",
-   "t": "La main froide",
-   "a": "Richard Yelo",
-   "s": "Polar, humour noir",
-   "h": "Les Humanoïdes associés",
-   "r": "Los Angeles, années 90 : une femme fait braquer son propre mari par une équipe très mal assortie.",
+   "t": "Slam !",
+   "a": "Pamela Ribon, Veronica Fish, Marina Julia",
+   "s": "Sport, amitié",
+   "h": "Delcourt",
+   "r": "Deux amies de roller derby se retrouvent dans des équipes rivales.",
    "i": [
     [
      "Éditeur",
-     "Les Humanoïdes associés"
+     "Delcourt"
     ],
     [
      "Sortie",
-     "6 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
-     "immanquable de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "bd",
-   "t": "La reine d'automne",
-   "a": "Borja González",
-   "s": "Conte fantastique",
-   "h": "Morgen",
-   "r": "Changée en louve blanche, Lin cherche la clé d'un labyrinthe peuplé de créatures.",
-   "i": [
-    [
-     "Éditeur",
-     "Morgen"
-    ],
-    [
-     "Sortie",
-     "6 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
-     "sélection de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "bd",
-   "t": "Os à poil",
-   "a": "Léon Graniou",
-   "s": "Humour tendre",
-   "h": "Albin Michel",
-   "r": "Mort à douze ans, un squelette sort de son cercueil dix ans plus tard et compte bien profiter de sa seconde vie.",
-   "i": [
-    [
-     "Éditeur",
-     "Albin Michel"
-    ],
-    [
-     "Sortie",
-     "6 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
-     "sélection de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "manga",
-   "t": "Télomère, tome 1",
-   "a": "Kakio Tsurukawa",
-   "s": "Post-apocalyptique",
-   "h": "Casterman",
-   "r": "Deux enfants nés de parents zombies traversent un monde en ruine ; leur existence pourrait tout changer.",
-   "i": [
-    [
-     "Éditeur",
-     "Casterman"
-    ],
-    [
-     "Sortie",
-     "6 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
-     "immanquable de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "manga",
-   "t": "Punk Gun, tome 1",
-   "a": "Naoki Oki",
-   "s": "Action punk",
-   "h": "Delcourt / Tonkam",
-   "r": "Dans les bas quartiers de Dead City, un gamin qui vit avec d'autres orphelins est aspiré par la guerre des bandes.",
-   "i": [
-    [
-     "Éditeur",
-     "Delcourt / Tonkam"
-    ],
-    [
-     "Sortie",
-     "7 janvier 2027"
+     "28 janvier 2027"
     ]
    ],
    "u": [
@@ -135,19 +31,97 @@
   {
    "g": "jan",
    "k": "comics",
-   "t": "The Beauty, tome 1",
-   "a": "Jeremy Haun, Jason A. Hurley, Emanuela Lupacchino",
-   "s": "Thriller, horreur",
-   "h": "Delcourt",
-   "r": "Une infection rend irrésistiblement beau, puis les malades commencent à mourir. Deux enquêteurs cherchent à comprendre.",
+   "t": "Sleep",
+   "a": "Zander Cannon",
+   "s": "Horreur psychologique",
+   "h": "Bliss",
+   "r": "Jonathan n'ose plus dormir : la nuit, quelque chose sort dans sa petite ville.",
    "i": [
     [
      "Éditeur",
-     "Delcourt"
+     "Bliss"
     ],
     [
      "Sortie",
-     "7 janvier 2027"
+     "28 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/les-5-comics-a-ne-pas-manquer-en-janvier",
+     "sélection de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "bd",
+   "t": "Ovo Astralis",
+   "a": "Mobidic",
+   "s": "Science-fiction intimiste",
+   "h": "Rue de Sèvres",
+   "r": "Sur une Terre désertée, une humanoïde répare un robot abandonné.",
+   "i": [
+    [
+     "Éditeur",
+     "Rue de Sèvres"
+    ],
+    [
+     "Sortie",
+     "27 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
+     "immanquable de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "bd",
+   "t": "Les fils de Baba Yaga",
+   "a": "Luís Louro",
+   "s": "Guerre, très sombre",
+   "h": "Oxymore",
+   "r": "Onze orphelins livrés à eux-mêmes dans les forêts du front russe.",
+   "i": [
+    [
+     "Éditeur",
+     "Oxymore"
+    ],
+    [
+     "Sortie",
+     "27 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
+     "immanquable de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "comics",
+   "t": "Punisher : Le roi des tueurs",
+   "a": "Jason Aaron, Jesús Saiz, Paul Azaceta",
+   "s": "Polar noir",
+   "h": "Panini Comics",
+   "r": "Des ninjas assassins proposent à Frank Castle de les diriger, contre le retour de sa femme.",
+   "i": [
+    [
+     "Éditeur",
+     "Panini Comics"
+    ],
+    [
+     "Sortie",
+     "20 janvier 2027"
     ]
    ],
    "u": [
@@ -165,46 +139,20 @@
   },
   {
    "g": "jan",
-   "k": "bd",
-   "t": "Aköln",
-   "a": "Camille Tonelli",
-   "s": "Fantastique",
-   "h": "Ankama",
-   "r": "Charlie n'a connu qu'une cité perdue en plein océan, jusqu'à ce que son passé refasse surface.",
+   "k": "manga",
+   "t": "Adou : Hybrides, tome 1",
+   "a": "Amano Jaku",
+   "s": "Cyberpunk",
+   "h": "Pika",
+   "r": "Une jeune femme protège un garçon muet aux pouvoirs végétaux, traqué par l'armée.",
    "i": [
     [
      "Éditeur",
-     "Ankama"
+     "Pika"
     ],
     [
      "Sortie",
-     "8 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
-     "sélection de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "comics",
-   "t": "Bridgewater",
-   "a": "Matz, Richard Dansky, Aurélien Morinière",
-   "s": "Épouvante, folklore",
-   "h": "Delcourt",
-   "r": "Quatre chercheurs s'enfoncent dans un coin du Massachusetts réputé hanté.",
-   "i": [
-    [
-     "Éditeur",
-     "Delcourt"
-    ],
-    [
-     "Sortie",
-     "12 janvier 2027"
+     "20 janvier 2027"
     ]
    ],
    "u": [
@@ -212,84 +160,6 @@
      "Ludum",
      "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
      "immanquable de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "bd",
-   "t": "Stefan le varan",
-   "a": "Emma Férey, Francesca Marinelli",
-   "s": "Fable féministe",
-   "h": "Glénat",
-   "r": "Après une agression, une journaliste reprend pied grâce à un varan géant qui parle.",
-   "i": [
-    [
-     "Éditeur",
-     "Glénat"
-    ],
-    [
-     "Sortie",
-     "13 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
-     "sélection de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "manga",
-   "t": "Bunny and Blade, tome 1",
-   "a": "Hiromi Ichikawa",
-   "s": "Fantastique sombre",
-   "h": "Crunchyroll",
-   "r": "Deux exorcistes liés par un deuil chassent les esprits à travers le Japon.",
-   "i": [
-    [
-     "Éditeur",
-     "Crunchyroll"
-    ],
-    [
-     "Sortie",
-     "13 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/les-5-mangas-a-ne-pas-manquer-en-janvier",
-     "sélection de janvier"
-    ]
-   ]
-  },
-  {
-   "g": "jan",
-   "k": "comics",
-   "t": "Krazy Kat",
-   "a": "George Herriman",
-   "s": "Patrimoine",
-   "h": "Les Rêveurs",
-   "r": "Nouveau volume du strip fondateur de Herriman, que Les Rêveurs rééditent avec soin.",
-   "i": [
-    [
-     "Éditeur",
-     "Les Rêveurs"
-    ],
-    [
-     "Sortie",
-     "14 janvier 2027"
-    ]
-   ],
-   "u": [
-    [
-     "Comicsblog",
-     "https://www.comicsblog.fr/agenda/2027/01",
-     "agenda des sorties VF"
     ]
    ]
   },
@@ -405,19 +275,201 @@
   {
    "g": "jan",
    "k": "comics",
-   "t": "Punisher : Le roi des tueurs",
-   "a": "Jason Aaron, Jesús Saiz, Paul Azaceta",
-   "s": "Polar noir",
-   "h": "Panini Comics",
-   "r": "Des ninjas assassins proposent à Frank Castle de les diriger, contre le retour de sa femme.",
+   "t": "Bridgewater",
+   "a": "Matz, Richard Dansky, Aurélien Morinière",
+   "s": "Épouvante, folklore",
+   "h": "Delcourt",
+   "r": "Quatre chercheurs s'enfoncent dans un coin du Massachusetts réputé hanté.",
    "i": [
     [
      "Éditeur",
-     "Panini Comics"
+     "Delcourt"
     ],
     [
      "Sortie",
-     "20 janvier 2027"
+     "14 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
+     "immanquable de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "comics",
+   "t": "Krazy Kat",
+   "a": "George Herriman",
+   "s": "Patrimoine",
+   "h": "Les Rêveurs",
+   "r": "Nouveau volume du strip fondateur de Herriman, que Les Rêveurs rééditent avec soin.",
+   "i": [
+    [
+     "Éditeur",
+     "Les Rêveurs"
+    ],
+    [
+     "Sortie",
+     "14 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Comicsblog",
+     "https://www.comicsblog.fr/agenda/2027/01",
+     "agenda des sorties VF"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "bd",
+   "t": "La main froide",
+   "a": "Richard Yelo",
+   "s": "Polar, humour noir",
+   "h": "Les Humanoïdes associés",
+   "r": "Los Angeles, années 90 : une femme fait braquer son propre mari par une équipe très mal assortie.",
+   "i": [
+    [
+     "Éditeur",
+     "Les Humanoïdes associés"
+    ],
+    [
+     "Sortie",
+     "13 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
+     "immanquable de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "bd",
+   "t": "Stefan le varan",
+   "a": "Emma Férey, Francesca Marinelli",
+   "s": "Fable féministe",
+   "h": "Glénat",
+   "r": "Après une agression, une journaliste reprend pied grâce à un varan géant qui parle.",
+   "i": [
+    [
+     "Éditeur",
+     "Glénat"
+    ],
+    [
+     "Sortie",
+     "13 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
+     "sélection de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "manga",
+   "t": "Bunny and Blade, tome 1",
+   "a": "Hiromi Ichikawa",
+   "s": "Fantastique sombre",
+   "h": "Crunchyroll",
+   "r": "Deux exorcistes liés par un deuil chassent les esprits à travers le Japon.",
+   "i": [
+    [
+     "Éditeur",
+     "Crunchyroll"
+    ],
+    [
+     "Sortie",
+     "13 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/les-5-mangas-a-ne-pas-manquer-en-janvier",
+     "sélection de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "bd",
+   "t": "Aköln",
+   "a": "Camille Tonelli",
+   "s": "Fantastique",
+   "h": "Ankama",
+   "r": "Charlie n'a connu qu'une cité perdue en plein océan, jusqu'à ce que son passé refasse surface.",
+   "i": [
+    [
+     "Éditeur",
+     "Ankama"
+    ],
+    [
+     "Sortie",
+     "8 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
+     "sélection de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "manga",
+   "t": "Punk Gun, tome 1",
+   "a": "Naoki Oki",
+   "s": "Action punk",
+   "h": "Delcourt / Tonkam",
+   "r": "Dans les bas quartiers de Dead City, un gamin qui vit avec d'autres orphelins est aspiré par la guerre des bandes.",
+   "i": [
+    [
+     "Éditeur",
+     "Delcourt / Tonkam"
+    ],
+    [
+     "Sortie",
+     "7 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
+     "immanquable de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "comics",
+   "t": "The Beauty, tome 1",
+   "a": "Jeremy Haun, Jason A. Hurley, Emanuela Lupacchino",
+   "s": "Thriller, horreur",
+   "h": "Delcourt",
+   "r": "Une infection rend irrésistiblement beau, puis les malades commencent à mourir. Deux enquêteurs cherchent à comprendre.",
+   "i": [
+    [
+     "Éditeur",
+     "Delcourt"
+    ],
+    [
+     "Sortie",
+     "7 janvier 2027"
     ]
    ],
    "u": [
@@ -435,20 +487,72 @@
   },
   {
    "g": "jan",
+   "k": "bd",
+   "t": "La reine d'automne",
+   "a": "Borja González",
+   "s": "Conte fantastique",
+   "h": "Morgen",
+   "r": "Changée en louve blanche, Lin cherche la clé d'un labyrinthe peuplé de créatures.",
+   "i": [
+    [
+     "Éditeur",
+     "Morgen"
+    ],
+    [
+     "Sortie",
+     "6 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
+     "sélection de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
+   "k": "bd",
+   "t": "Os à poil",
+   "a": "Léon Graniou",
+   "s": "Humour tendre",
+   "h": "Albin Michel",
+   "r": "Mort à douze ans, un squelette sort de son cercueil dix ans plus tard et compte bien profiter de sa seconde vie.",
+   "i": [
+    [
+     "Éditeur",
+     "Albin Michel"
+    ],
+    [
+     "Sortie",
+     "6 janvier 2027"
+    ]
+   ],
+   "u": [
+    [
+     "Ludum",
+     "https://www.ludum.fr/blog/bd-mangas-comics/les-10-bd-a-ne-pas-manquer-en-janvier",
+     "sélection de janvier"
+    ]
+   ]
+  },
+  {
+   "g": "jan",
    "k": "manga",
-   "t": "Adou : Hybrides, tome 1",
-   "a": "Amano Jaku",
-   "s": "Cyberpunk",
-   "h": "Pika",
-   "r": "Une jeune femme protège un garçon muet aux pouvoirs végétaux, traqué par l'armée.",
+   "t": "Télomère, tome 1",
+   "a": "Kakio Tsurukawa",
+   "s": "Post-apocalyptique",
+   "h": "Casterman",
+   "r": "Deux enfants nés de parents zombies traversent un monde en ruine ; leur existence pourrait tout changer.",
    "i": [
     [
      "Éditeur",
-     "Pika"
+     "Casterman"
     ],
     [
      "Sortie",
-     "20 janvier 2027"
+     "6 janvier 2027"
     ]
    ],
    "u": [
@@ -462,63 +566,65 @@
   {
    "g": "jan",
    "k": "bd",
-   "t": "Ovo Astralis",
-   "a": "Mobidic",
-   "s": "Science-fiction intimiste",
-   "h": "Rue de Sèvres",
-   "r": "Sur une Terre désertée, une humanoïde répare un robot abandonné.",
+   "t": "Syndrome K",
+   "a": "Luca Blengino, David Goy, Alberto Pagliaro",
+   "s": "Historique, suspense",
+   "h": "Glénat",
+   "r": "Rome, octobre 1943 : deux enfants échappent à la rafle du ghetto et rejoignent à la nage un hôpital qui cache des Juifs. Un suspense tendu, porté par un dessin expressionniste.",
    "i": [
     [
      "Éditeur",
-     "Rue de Sèvres"
+     "Glénat"
     ],
     [
      "Sortie",
-     "27 janvier 2027"
+     "6 janvier 2027"
     ]
    ],
    "u": [
     [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
-     "immanquable de janvier"
+     "Planète BD",
+     "https://planetebd.com/bd/glenat/syndrome-k/syndrome-k/63738.html",
+     "avis très favorable"
     ]
-   ]
+   ],
+   "v": "2027-01-01"
   },
   {
    "g": "jan",
    "k": "bd",
-   "t": "Les fils de Baba Yaga",
-   "a": "Luís Louro",
-   "s": "Guerre, très sombre",
-   "h": "Oxymore",
-   "r": "Onze orphelins livrés à eux-mêmes dans les forêts du front russe.",
+   "t": "Nos désobéissances",
+   "a": "Laurent Galandon, Grazia La Padula",
+   "s": "Historique, sororité",
+   "h": "Futuropolis",
+   "r": "Dans la France des années 1950, des jeunes femmes jugées insoumises sont enfermées dans un centre de redressement. L'aquarelle séduit, le propos paraît parfois en avance sur son époque.",
    "i": [
     [
      "Éditeur",
-     "Oxymore"
+     "Futuropolis"
     ],
     [
      "Sortie",
-     "27 janvier 2027"
+     "6 janvier 2027"
     ]
    ],
    "u": [
     [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
-     "immanquable de janvier"
+     "Planète BD",
+     "https://planetebd.com/bd/futuropolis/nos-desobeissances/nos-desobeissances/63756.html",
+     "avis favorable"
     ]
-   ]
+   ],
+   "v": "2027-01-01"
   },
   {
-   "g": "jan",
-   "k": "bd",
-   "t": "Slam !",
-   "a": "Pamela Ribon, Veronica Fish, Marina Julia",
-   "s": "Sport, amitié",
+   "g": "an",
+   "k": "comics",
+   "t": "Là où murmurent les ronces",
+   "a": "Julian Estrada Brier",
+   "s": "Horreur, folklore",
    "h": "Delcourt",
-   "r": "Deux amies de roller derby se retrouvent dans des équipes rivales.",
+   "r": "Dans l'Amérique du XIXe siècle, l'or caché par un père de famille pauvre réveille une malédiction au fond des bois.",
    "i": [
     [
      "Éditeur",
@@ -526,42 +632,314 @@
     ],
     [
      "Sortie",
-     "28 janvier 2027"
+     "5 novembre 2026"
     ]
    ],
    "u": [
     [
-     "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/bd-mangas-comics-les-immanquables-du-mois-de-janvier",
-     "immanquable de janvier"
+     "BoDoï",
+     "https://www.bodoi.info/la-ou-murmurent-les-ronces/",
+     "avis très favorable"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleurs-comics-de-lannee/",
+     "7e du top comics 2026"
     ]
-   ]
+   ],
+   "v": "2027-01-01"
   },
   {
-   "g": "jan",
+   "g": "an",
    "k": "comics",
-   "t": "Sleep",
-   "a": "Zander Cannon",
-   "s": "Horreur psychologique",
-   "h": "Bliss",
-   "r": "Jonathan n'ose plus dormir : la nuit, quelque chose sort dans sa petite ville.",
+   "t": "Deicidium, tome 1",
+   "a": "Ram V, Evan Cagle",
+   "s": "Techno-fantasy",
+   "h": "Morgen",
+   "r": "Dans un monde où la foi se vend comme une marchandise, plusieurs destins se rapprochent autour d'un événement encore secret. Mise en scène spectaculaire.",
    "i": [
     [
      "Éditeur",
-     "Bliss"
+     "Morgen"
     ],
     [
      "Sortie",
-     "28 janvier 2027"
+     "28 octobre 2026"
+    ]
+   ],
+   "u": [
+    [
+     "BoDoï",
+     "https://www.bodoi.info/deicidium-1",
+     "avis très favorable"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleurs-comics-de-lannee/",
+     "6e du top comics 2026"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "comics",
+   "t": "L'Homme invisible",
+   "a": "James Tynion IV, Dani",
+   "s": "Horreur",
+   "h": "Urban Comics",
+   "r": "Avant l'expérience qui l'a rendu célèbre, Jack Griffin était déjà un homme dangereux. Un prologue au film de James Whale, aux ombres expressionnistes.",
+   "i": [
+    [
+     "Éditeur",
+     "Urban Comics"
+    ],
+    [
+     "Sortie",
+     "16 octobre 2026"
+    ]
+   ],
+   "u": [
+    [
+     "BoDoï",
+     "https://www.bodoi.info/lhomme-invisible",
+     "avis très favorable"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleurs-comics-de-lannee/",
+     "2e du top comics 2026"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "manga",
+   "t": "RIOT, tome 1",
+   "a": "Yûta Tsukada",
+   "s": "Tranche de vie",
+   "h": "Le Lézard noir",
+   "r": "Deux lycéens d'une petite ville côtière se lancent dans la fabrication d'un fanzine. Ambiance proche de Hirayasumi ; le tome 2 est annoncé le 13 janvier.",
+   "i": [
+    [
+     "Éditeur",
+     "Le Lézard noir"
+    ],
+    [
+     "Sortie",
+     "14 octobre 2026"
+    ]
+   ],
+   "u": [
+    [
+     "Manga-news",
+     "https://www.manga-news.com/index.php/manga/critique/RIOT/vol-1",
+     "17/20"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "bd",
+   "t": "L'Homme de fer-blanc",
+   "a": "Camille Jourdy",
+   "s": "Comédie dramatique",
+   "h": "Actes Sud BD",
+   "r": "Un été dans le Jura, Billie, douze ans, découvre que son père a un demi-frère installé sur une péniche. Dialogues drôles et aquarelles fines.",
+   "i": [
+    [
+     "Éditeur",
+     "Actes Sud BD"
+    ],
+    [
+     "Sortie",
+     "7 octobre 2026"
+    ]
+   ],
+   "u": [
+    [
+     "BoDoï",
+     "https://www.bodoi.info/lhomme-de-fer-blanc/",
+     "avis favorable"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans trois des huit tops 2026"
+    ],
+    [
+     "Bédéphiles",
+     "https://www.bedephiles.fr/angouleme-2027-selection-officielle",
+     "Angoulême 2027, récit complet"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "comics",
+   "t": "Uri Tupka et les dieux",
+   "a": "Mike Mignola",
+   "s": "Fantasy",
+   "h": "Delcourt",
+   "r": "Un théologien accusé d'hérésie fuit vers la cité des dieux. Le créateur de Hellboy s'y offre un nouvel univers, d'une grande invention visuelle.",
+   "i": [
+    [
+     "Éditeur",
+     "Delcourt"
+    ],
+    [
+     "Sortie",
+     "3 septembre 2026"
+    ]
+   ],
+   "u": [
+    [
+     "BoDoï",
+     "https://www.bodoi.info/uri-tupka-et-les-dieux/",
+     "avis très favorable"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleurs-comics-de-lannee/",
+     "1er du top comics 2026"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "comics",
+   "t": "Tout ce qui meurt et agonise",
+   "a": "Tate Brombal, Jacob Phillips",
+   "s": "Horreur intime",
+   "h": "Urban Comics",
+   "r": "Depuis douze ans, Jack prend soin de ses proches devenus zombies. L'arrivée d'autres survivants menace ce fragile équilibre.",
+   "i": [
+    [
+     "Éditeur",
+     "Urban Comics"
+    ],
+    [
+     "Sortie",
+     "28 août 2026"
+    ]
+   ],
+   "u": [
+    [
+     "BoDoï",
+     "https://www.bodoi.info/tout-ce-qui-meurt-et-agonise/",
+     "avis favorable"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleurs-comics-de-lannee/",
+     "8e du top comics 2026"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "manga",
+   "t": "Pippira Note, tome 1",
+   "a": "Fumiyo Kôno",
+   "s": "Tranche de vie",
+   "h": "Kana",
+   "r": "Une jeune serveuse recueille une perruche et partage son quotidien avec elle. Des gags en quatre cases, doux, à lire par petites doses.",
+   "i": [
+    [
+     "Éditeur",
+     "Kana"
+    ],
+    [
+     "Sortie",
+     "28 août 2026"
+    ]
+   ],
+   "u": [
+    [
+     "Manga-news",
+     "https://www.manga-news.com/index.php/manga/critique/Pippira-Note/vol-1",
+     "15,5/20"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "manga",
+   "t": "Fujii sur ton chemin, tome 1",
+   "a": "Nabekurao",
+   "s": "Tranche de vie",
+   "h": "Le Lézard noir",
+   "r": "Un employé très discret intrigue peu à peu tous ceux qui le croisent.",
+   "i": [
+    [
+     "Éditeur",
+     "Le Lézard noir"
+    ],
+    [
+     "Sortie",
+     "11 mars 2026"
     ]
    ],
    "u": [
     [
      "Ludum",
-     "https://www.ludum.fr/blog/bd-mangas-comics/les-5-comics-a-ne-pas-manquer-en-janvier",
-     "sélection de janvier"
+     "https://www.ludum.fr/blog/bd-mangas-comics/les-50-meilleurs-nouveaux-mangas-de-2026",
+     "50 meilleurs mangas 2026"
     ]
-   ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "bd",
+   "t": "I.E.U.F.",
+   "a": "Antoine Marchalot",
+   "s": "BD indépendante",
+   "h": "Atrabile",
+   "r": "L'un des livres indépendants qui a le plus rassemblé la rédaction de BoDoï en 2026.",
+   "i": [
+    [
+     "Éditeur",
+     "Atrabile"
+    ]
+   ],
+   "u": [
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans quatre des huit tops 2026"
+    ]
+   ],
+   "v": "2027-01-01"
+  },
+  {
+   "g": "an",
+   "k": "bd",
+   "t": "Un jardin de sphères",
+   "a": "Linnea Sterte",
+   "s": "BD indépendante",
+   "h": "Éditions de la Cerise",
+   "r": "Choisi comme livre de l'année par deux rédacteurs de BoDoï.",
+   "i": [
+    [
+     "Éditeur",
+     "Éditions de la Cerise"
+    ]
+   ],
+   "u": [
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans trois des huit tops 2026"
+    ]
+   ],
+   "v": "2027-01-01"
   },
   {
    "g": "an",
@@ -596,6 +974,11 @@
      "Ludum",
      "https://www.ludum.fr/blog/bd-mangas-comics/les-50-meilleures-nouvelles-bd-de-2026",
      "50 meilleures BD 2026"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans cinq des huit tops 2026"
     ]
    ]
   },
@@ -627,6 +1010,11 @@
      "Ludum",
      "https://www.ludum.fr/blog/bd-mangas-comics/les-50-meilleures-nouvelles-bd-de-2026",
      "50 meilleures BD 2026"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans deux des huit tops 2026"
     ]
    ]
   },
@@ -658,6 +1046,11 @@
      "Ludum",
      "https://www.ludum.fr/blog/bd-mangas-comics/les-50-meilleures-nouvelles-bd-de-2026",
      "50 meilleures BD 2026"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans quatre des huit tops 2026"
     ]
    ]
   },
@@ -680,6 +1073,11 @@
      "L'Éclaireur Fnac",
      "https://leclaireur.fnac.com/selection/cp72337-prix-bd-fnac-france-inter-2027-decouvrez-les-finalistes-et-la-selection/",
      "finaliste Fnac France Inter"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans deux des huit tops 2026"
     ]
    ]
   },
@@ -695,9 +1093,18 @@
     [
      "Éditeur",
      "Delcourt"
+    ],
+    [
+     "Sortie",
+     "15 octobre 2026"
     ]
    ],
    "u": [
+    [
+     "Bédéphiles",
+     "https://www.bedephiles.fr/prix-bd-2026-tous-les-laureats",
+     "Prix Landerneau BD 2026"
+    ],
     [
      "L'Éclaireur Fnac",
      "https://leclaireur.fnac.com/selection/cp72337-prix-bd-fnac-france-inter-2027-decouvrez-les-finalistes-et-la-selection/",
@@ -769,6 +1176,16 @@
      "Comicsblog",
      "https://www.comicsblog.fr/53166-angouleme_BD_2027__deecouvrez_tous_les_comics_nommees_dans_la_seelection_officielle",
      "comics nommés à Angoulême"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans trois des huit tops 2026"
+    ],
+    [
+     "The Beat",
+     "https://www.comicsbeat.com/the-beats-best-comics-of-2026/",
+     "meilleurs comics 2026 (VO)"
     ]
    ]
   },
@@ -800,6 +1217,11 @@
      "Ludum",
      "https://www.ludum.fr/blog/bd-mangas-comics/les-50-meilleures-nouvelles-bd-de-2026",
      "50 meilleures BD 2026"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans deux des huit tops 2026"
     ]
    ]
   },
@@ -831,6 +1253,11 @@
      "Ludum",
      "https://www.ludum.fr/blog/bd-mangas-comics/les-50-meilleures-nouvelles-bd-de-2026",
      "50 meilleures BD 2026"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans deux des huit tops 2026"
     ]
    ]
   },
@@ -853,6 +1280,11 @@
      "Livres Hebdo",
      "https://www.livreshebdo.fr/article/les-selections-officielles-du-festival-angouleme-bande-dessinee",
      "Angoulême 2027, récit complet"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans trois des huit tops 2026"
     ]
    ]
   },
@@ -875,6 +1307,11 @@
      "Livres Hebdo",
      "https://www.livreshebdo.fr/article/les-selections-officielles-du-festival-angouleme-bande-dessinee",
      "Angoulême 2027, récit complet"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans cinq des huit tops 2026"
     ]
    ]
   },
@@ -906,6 +1343,11 @@
      "Ludum",
      "https://www.ludum.fr/blog/bd-mangas-comics/les-50-meilleures-nouvelles-bd-de-2026",
      "50 meilleures BD 2026"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans deux des huit tops 2026"
     ]
    ]
   },
@@ -1042,6 +1484,11 @@
      "Comicsblog",
      "https://www.comicsblog.fr/53166-angouleme_BD_2027__deecouvrez_tous_les_comics_nommees_dans_la_seelection_officielle",
      "comics nommés à Angoulême"
+    ],
+    [
+     "The Beat",
+     "https://www.comicsbeat.com/the-beats-best-comics-of-2026/",
+     "meilleurs comics 2026 (VO)"
     ]
    ]
   },
@@ -1215,6 +1662,11 @@
      "Comicsblog",
      "https://www.comicsblog.fr/52714-Batman_Prime_La_Fourriere_des_animaux_et_Resident_alien_dans_le_Cahier_Critique_VF",
      "avis très favorable"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleurs-comics-de-lannee/",
+     "4e du top comics 2026"
     ]
    ]
   },
@@ -1461,6 +1913,11 @@
      "Comicsblog",
      "https://www.comicsblog.fr/53166-angouleme_BD_2027__deecouvrez_tous_les_comics_nommees_dans_la_seelection_officielle",
      "comics nommés à Angoulême"
+    ],
+    [
+     "BoDoï",
+     "https://www.bodoi.info/best-of-2026-les-meilleures-bd-de-lannee/",
+     "dans trois des huit tops 2026"
     ]
    ]
   },
