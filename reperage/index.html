@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Altouul Repérage</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap">
+<style>
+:root{--soft:#5f5f5f;--line:#dcdcdc;--acc:#7c1626}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#141414;color-scheme:light;font:15px/1.5 Newsreader,Georgia,serif}
+header,main{max-width:1120px;margin:auto;padding-inline:max(18px,4vw)}
+h1,h2,h3,p{margin:0;font-weight:400}a{color:inherit;text-underline-offset:3px}a:hover{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h1{font-size:clamp(34px,6vw,52px);font-weight:300;text-align:center;letter-spacing:-.02em;line-height:1;padding:clamp(24px,5vw,44px) 0 20px;border-bottom:1px solid #141414}
+.t{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;align-items:start;padding:20px 0 0}.t p{flex:1 1 300px;max-width:60ch;color:var(--soft)}
+select{font:inherit;font-size:16px;background:#fff;color:inherit;border:0;border-bottom:1px solid #141414;min-height:44px}
+h2{font-size:23px;font-style:italic;font-weight:300;padding:32px 0 14px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:26px 20px}
+.g button{font:inherit;color:inherit;text-align:left;background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column}
+.c{display:grid;place-items:center;aspect-ratio:1;width:100%;background:#f3f1ef;overflow:hidden;margin-bottom:8px;text-align:center}
+.c img{width:100%;height:100%;object-fit:cover;display:block}.c span{padding:12px;font-style:italic;color:var(--soft)}
+.g b{font-weight:400;font-size:18px;line-height:1.2}.g button:hover b{color:var(--acc)}.g small{font-size:13px;color:var(--soft)}.g strong{font-weight:500;color:var(--acc)}
+dialog{border:0;padding:0;width:min(760px,calc(100vw - 28px));max-height:calc(100dvh - 28px);overflow:auto;color:inherit}dialog::backdrop{background:#000a}
+.d{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:24px}.d h3{font-size:26px;line-height:1.1}.d p{margin-top:10px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin:16px 0}dt{color:var(--soft);font-style:italic}dd{margin:0}dd a{display:block}
+#x{font:inherit;background:none;border:1px solid #141414;min-height:44px;padding:6px 18px;cursor:pointer;color:inherit}
+footer{padding:44px 0 60px;color:var(--soft);font-size:13px}
+@media(max-width:560px){.g{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.d{grid-template-columns:1fr;padding:18px}.d .c{max-width:220px}}
+.cc{display:grid;grid-template-columns:7.5em minmax(0,1.5fr) minmax(0,1fr);gap:2px 20px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline;text-decoration:none}.cc b{font-weight:400;font-size:18px;line-height:1.25}.cc time{font-style:italic;color:var(--acc)}.cc small{display:block;font-size:13px;color:var(--soft)}.cc:hover b{color:var(--acc)}
+@media(max-width:620px){.cc{grid-template-columns:5.5em minmax(0,1fr)}.cc span:last-child{grid-column:2}}
+.sm{display:flex;align-items:flex-end;gap:4px}.sm button{font:inherit;color:inherit;background:none;border:0;min-width:44px;min-height:44px;cursor:pointer;font-size:20px}.sm button:disabled{opacity:.25;cursor:default}.sm button:hover:not(:disabled){color:var(--acc)}.neuf{font-style:italic;color:var(--acc);font-size:13px;margin-left:8px}
+.c{aspect-ratio:1}.c img{object-fit:contain}.fl{display:flex;flex-wrap:wrap;gap:4px 24px}.fl button{font:inherit;background:none;border:0;color:var(--soft);min-height:44px;padding:0;cursor:pointer}.fl button[aria-pressed=true]{color:var(--acc);font-style:italic}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 28px;border-bottom:1px solid var(--line)}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;color:var(--soft)}nav a[aria-current]{color:var(--acc);font-style:italic}
+</style></head><body>
+<header><h1>Altouul Repérage</h1><nav aria-label="Pages"><a href="../">Musique</a><a href="../bd/">BD</a><a href="../sorties/">Sorties</a><a href="../reperage/" aria-current="page">Repérage</a></nav><div class="t"><p id="note">Chargement…</p><div class="fl" id="fl" role="group" aria-label="Filtrer"></div></div></header>
+<main><div id="liste"></div><footer>Visuels chargés depuis Bandcamp et Deezer. Résumés écrits à partir des pages liées.</footer></main>
+<dialog id="dlg" aria-label="Fiche du groupe"></dialog>
+<script>{
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),https=u=>/^https:\/\//.test(u||''),L=(u,n)=>https(u)?`<a href="${e(u)}" target="_blank" rel="noopener">${e(n)}</a>`:'';
+let A=[],f='',n=0;
+$('fl').onclick=ev=>{const b=ev.target.closest('button');if(b){f=b.dataset.k;show();$('fl').querySelector(`[data-k="${f}"]`).focus()}};
+const fl=l=>$('fl').innerHTML=l.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${f==k}">${l}</button>`).join('');
+const nz=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+// Sans pochette Bandcamp : Deezer, seulement si l'artiste ET le disque correspondent
+const dz=q=>new Promise(r=>{const cb='dz'+n++,s=document.createElement('script'),end=v=>{clearTimeout(t);window[cb]=()=>{};s.remove();r(v)},t=setTimeout(()=>end(null),8000);window[cb]=end;s.onerror=()=>end(null);s.src='https://api.deezer.com/search/album?output=jsonp&limit=25&callback='+cb+'&q='+encodeURIComponent(q);document.head.append(s)});
+const art=x=>https(x.im)?`<img src="${e(x.im)}" alt="Visuel de ${e(x.a)}">`:`<span>${e(x.a)}</span>`;
+const paint=x=>document.querySelectorAll(`[data-i="${A.indexOf(x)}"] .c`).forEach(c=>{c.innerHTML=art(x);const i=c.firstChild;i.onerror=()=>{x.im='';paint(x)}});
+const show=()=>{fl([['','Tous'],['ly','Lyon'],['fr','Ailleurs en France'],['d','En concert']]);
+ $('liste').innerHTML=[['ly','Lyon et alentour'],['fr','Ailleurs en France']].map(([g,h])=>{const l=A.filter(x=>x.g==g&&(!f||f==g||f=='d'&&!/^Pas de/.test(x.h)));return l.length?`<h2>${h}</h2><div class="g">${l.map(x=>`<button data-i="${A.indexOf(x)}"><span class="c"></span><b>${e(x.a)}</b><em>${e(x.c)}</em><small>${e(x.s)}</small>${/^Pas de/.test(x.h)?'':`<small><strong>${e(x.h)}</strong></small>`}</button>`).join('')}</div>`:''}).join('');A.forEach(paint)};
+fetch('items.json',{cache:'no-cache'}).then(r=>r.json()).then(async d=>{A=d.items;$('note').textContent=d.note;show();
+ for(const x of A){const t=x.t.split(',')[0];if(x.im||!t||/^Premier/.test(t))continue;const r=await dz(x.a+' '+t),h=(r?.data||[]).find(k=>nz(k.artist?.name)==nz(x.a)&&(' '+nz(k.title)+' ').includes(' '+nz(t)+' '));if(h&&https(h.cover_big)){x.im=h.cover_big;paint(x)}}}).catch(()=>{$('note').textContent='La sélection n’a pas pu être chargée.'});
+const val=v=>Array.isArray(v)?v.map(k=>Array.isArray(k)?L(k[1],k[0]):`<span style="display:block">${e(k)}</span>`).join(''):e(v);
+document.addEventListener('click',ev=>{if(ev.target.id=='x'||ev.target==$('dlg'))return $('dlg').close();const b=ev.target.closest('.g button');if(!b)return;const x=A[b.dataset.i],s=encodeURIComponent(x.a);
+ $('dlg').innerHTML=`<div class="d" data-i="${b.dataset.i}"><div><div class="c"></div></div><div><h3>${e(x.a)}</h3><em>${e(x.c)} · ${e(x.s)}</em><p>${e(x.r)}</p><dl>${x.i.filter(k=>!/^(Non trouv|Aucune)/.test(k[1])).map(k=>`<dt>${e(k[0])}</dt><dd>${val(k[1])}</dd>`).join('')}<dt>Chercher</dt><dd>${L('https://bandcamp.com/search?item_type=b&q='+s,'Sur Bandcamp')}${L('https://www.youtube.com/results?search_query='+s,'Sur YouTube')}</dd><dt>Lire</dt><dd>${x.u.map(u=>L(u[1],u[0]+(u[2]?' : '+u[2]:''))).join('')}</dd></dl><button id="x">Fermer</button></div></div>`;paint(x);$('dlg').showModal()});
+}</script></body></html>

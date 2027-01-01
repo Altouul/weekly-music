@@ -28,8 +28,9 @@ footer{padding:44px 0 60px;color:var(--soft);font-size:13px}
 @media(max-width:620px){.cc{grid-template-columns:5.5em minmax(0,1fr)}.cc span:last-child{grid-column:2}}
 .sm{display:flex;align-items:flex-end;gap:4px}.sm button{font:inherit;color:inherit;background:none;border:0;min-width:44px;min-height:44px;cursor:pointer;font-size:20px}.sm button:disabled{opacity:.25;cursor:default}.sm button:hover:not(:disabled){color:var(--acc)}.neuf{font-style:italic;color:var(--acc);font-size:13px;margin-left:8px}
 .c{aspect-ratio:3/4}.c img{object-fit:contain}.fl{display:flex;flex-wrap:wrap;gap:4px 24px}.fl button{font:inherit;background:none;border:0;color:var(--soft);min-height:44px;padding:0;cursor:pointer}.fl button[aria-pressed=true]{color:var(--acc);font-style:italic}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 28px;border-bottom:1px solid var(--line)}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;color:var(--soft)}nav a[aria-current]{color:var(--acc);font-style:italic}
 </style></head><body>
-<header><h1>Altouul Weekly BD</h1><div class="t"><p id="note">Chargement…</p><div class="fl" id="fl" role="group" aria-label="Filtrer"></div></div></header>
+<header><h1>Altouul Weekly BD</h1><nav aria-label="Pages"><a href="../">Musique</a><a href="../bd/" aria-current="page">BD</a><a href="../sorties/">Sorties</a><a href="../reperage/">Repérage</a></nav><div class="t"><p id="note">Chargement…</p><div class="fl" id="fl" role="group" aria-label="Filtrer"></div></div></header>
 <main><div id="liste"></div><footer>Couvertures chargées depuis Open Library et Apple Books ; certaines arrivent après quelques secondes, d’autres n’y figurent pas. Résumés écrits à partir des pages liées.</footer></main>
 <dialog id="dlg" aria-label="Fiche du livre"></dialog>
 <script>{

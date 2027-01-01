@@ -1,0 +1,345 @@
+{
+ "maj": "2027-01-01",
+ "dates": [
+  {
+   "g": "expo",
+   "j": "2026-02-07",
+   "f": "2027-02-07",
+   "t": "Au Mali, quand les animaux dansent",
+   "l": "Musée des Confluences, Lyon 2e",
+   "s": "La donation Sonia et Albert Loeb.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/au-mali-quand-les-animaux-dansent-donation-sonia-et-albert-loeb"
+  },
+  {
+   "g": "expo",
+   "j": "2026-07-23",
+   "f": "2027-02-17",
+   "t": "Le Rhône et la Saône vus par les artistes",
+   "l": "Tomaselli Collection, Lyon 3e",
+   "s": "Les deux fleuves en peinture.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/le-rhone-et-la-saone-vus-par-les-artistes"
+  },
+  {
+   "g": "expo",
+   "j": "2026-09-04",
+   "f": "2027-01-24",
+   "t": "Alphonse Mucha",
+   "l": "13 rue de la Barre, Lyon 2e",
+   "s": "Le maître tchèque de l'affiche Art nouveau.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/alphonse-mucha"
+  },
+  {
+   "g": "expo",
+   "j": "2026-09-04",
+   "f": "2027-02-28",
+   "t": "Robert Doisneau : Instants donnés",
+   "l": "La Sucrière, Lyon 2e",
+   "s": "Grande exposition photo.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/robert-doisneau-instants-donnes"
+  },
+  {
+   "g": "expo",
+   "j": "2026-09-11",
+   "f": "2027-03-14",
+   "t": "Musée sentimental",
+   "l": "Musée des Beaux-Arts, Lyon 1er",
+   "s": "Breton, Spoerri, Cornell, Messager, Duchamp, Ben : une quarantaine d'artistes et leurs collections, avec le Centre Pompidou.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/musee-sentimental"
+  },
+  {
+   "g": "expo",
+   "j": "2026-10-15",
+   "f": "2027-04-15",
+   "t": "Théâtres romains, photos",
+   "l": "6 rue de l'Antiquaille, Lyon 5e",
+   "s": "Exposition photo de Lugdunum.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/exposition-photo-theatres-romains-quand-l-histoire-faconne-les-destins"
+  },
+  {
+   "g": "expo",
+   "j": "2026-11-07",
+   "f": "2027-01-30",
+   "t": "Sillage",
+   "l": "Âmes Sœurs, Lyon 5e",
+   "s": "Chez une maison d'édition du Vieux Lyon.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/sillage"
+  },
+  {
+   "g": "broc",
+   "j": "2027-01-02",
+   "f": "2027-02-27",
+   "t": "Puces du Canal, les samedis",
+   "l": "Villeurbanne",
+   "s": "Déballage chaque samedi. Aussi ouvert le jeudi et le dimanche.",
+   "p": "",
+   "u": "https://brocabrac.fr/69/lyon/janvier/"
+  },
+  {
+   "g": "expo",
+   "j": "2027-01-04",
+   "f": "2027-01-30",
+   "t": "Arch'ivres en Turakie",
+   "l": "Archives municipales, Lyon 2e",
+   "s": "L'univers du Turak Théâtre aux Archives.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/arch-ivres-en-turakie"
+  },
+  {
+   "g": "expo",
+   "j": "2027-01-07",
+   "f": "2027-01-17",
+   "t": "L'Hivernal de Lyon",
+   "l": "18-20 quai de Bondy, Lyon 5e",
+   "s": "Salon de l'Association régionale des arts.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/expositions/l-hivernal-de-lyon"
+  },
+  {
+   "g": "expo",
+   "j": "2027-01-07",
+   "f": "2027-01-25",
+   "t": "Étrange étranger, exposition collective",
+   "l": "La Galerie de BosKop, Lyon 7e",
+   "s": "Petite galerie associative de la Guillotière. Vernissage le 7 janvier de 19 h à 22 h.",
+   "p": "",
+   "u": "https://www.agenda-des-sorties.com/detail.php?id=350543"
+  },
+  {
+   "g": "broc",
+   "j": "2027-01-23",
+   "f": "2027-01-23",
+   "t": "Vide-grenier et vide-dressing",
+   "l": "Halle des Sports, Saint-Bonnet-de-Mure",
+   "s": "En salle, donc à l'abri.",
+   "p": "",
+   "u": "https://brocabrac.fr/69/vide-grenier/janvier/"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-25",
+   "f": "2027-01-27",
+   "t": "Proz, récit d'une catabase",
+   "l": "Théâtre de l'Élysée, Lyon 7e",
+   "s": "Théâtre, par la compagnie Et maintenant.",
+   "p": "11, 14 ou 17 € au choix",
+   "u": "https://agenda.villemorte.fr/event/proz-recit-dune-catabase-cie-et-maintenant-maud-peyrache"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-26",
+   "f": "2027-02-18",
+   "t": "Les Bobines du sacré",
+   "l": "Bibliothèque municipale, Lyon",
+   "s": "Festival entre cinéma, sciences et religions.",
+   "p": "",
+   "u": "https://www.lyon.fr/evenement/conference/les-bobines-du-sacre"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-28",
+   "f": "2027-01-28",
+   "t": "La veillée : contes astronomiques",
+   "l": "Théâtre de l'Élysée, Lyon 7e",
+   "s": "Théâtre, par la compagnie Petit Grabuge.",
+   "p": "11, 14 ou 17 € au choix",
+   "u": "https://agenda.villemorte.fr/event/la-veillee-contes-astronomiques-cie-petit-grabuge"
+  },
+  {
+   "g": "libre",
+   "j": "2027-01-28",
+   "f": "2027-01-28",
+   "t": "Souvenirs, micro ouvert slam, poésie et rap",
+   "l": "BosKop, Lyon 7e",
+   "s": "Scène ouverte avec musiciens.",
+   "p": "Adhésion 3 € + chapeau",
+   "u": "https://agenda.villemorte.fr/event/souvenirs-micro-ouvert-slam-poesie-and-rap-en-musique-live"
+  },
+  {
+   "g": "scene",
+   "j": "2027-01-28",
+   "f": "2027-02-01",
+   "t": "Drôle d'endroit pour des rencontres",
+   "l": "Les Alizés, Bron",
+   "s": "Festival de cinéma.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/cine"
+  },
+  {
+   "g": "broc",
+   "j": "2027-01-31",
+   "f": "2027-01-31",
+   "t": "Vide-grenier de Saint-Romain-en-Gal",
+   "l": "Salle polyvalente, Saint-Romain-en-Gal",
+   "s": "Au sud de Lyon, en face de Vienne.",
+   "p": "",
+   "u": "https://brocabrac.fr/69/vide-grenier/janvier/"
+  },
+  {
+   "g": "scene",
+   "j": "2027-02-02",
+   "f": "2027-02-06",
+   "t": "Hautes perchées",
+   "l": "Théâtre des Célestins, Lyon 2e",
+   "s": "Spectacle.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/tous-les-evenements"
+  },
+  {
+   "g": "bebe",
+   "j": "2027-02-03",
+   "f": "2027-02-03",
+   "t": "Petit Poet'",
+   "l": "Au Rikiki, Lyon 1er",
+   "s": "Spectacle très jeune public : chant, comptines français-anglais et objets. De 10 h 30 à 11 h.",
+   "p": "10 €",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/petit-poet"
+  },
+  {
+   "g": "scene",
+   "j": "2027-02-04",
+   "f": "2027-02-05",
+   "t": "Nelvar, le royaume sans peuple",
+   "l": "La Machinerie, Vénissieux",
+   "s": "Théâtre, Logan de Carvalho et Margaux Desailly.",
+   "p": "5 à 19 €",
+   "u": "https://agenda.villemorte.fr/event/nelvar-le-royaume-sans-peuple-logan-de-carvalho-et-margaux-desailly"
+  },
+  {
+   "g": "scene",
+   "j": "2027-02-04",
+   "f": "2027-02-07",
+   "t": "Festival Synth Chapelle",
+   "l": "Chapelle de la Trinité, Lyon 2e",
+   "s": "Quatre jours de festival dans une chapelle de la Presqu'île.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/tous-les-evenements?insee=69382&page=4"
+  },
+  {
+   "g": "broc",
+   "j": "2027-02-06",
+   "f": "2027-02-07",
+   "t": "Farfouille d'hiver",
+   "l": "Maison des Familles, Villefranche-sur-Saône",
+   "s": "Vide-grenier à une trentaine de kilomètres.",
+   "p": "",
+   "u": "https://brocabrac.fr/69/villeurbanne/fevrier/"
+  },
+  {
+   "g": "bebe",
+   "j": "2027-02-10",
+   "f": "2027-02-10",
+   "t": "Petit Poet'",
+   "l": "Au Rikiki, Lyon 1er",
+   "s": "Seconde date, de 10 h 30 à 11 h. Âge minimum non précisé : à demander à la réservation.",
+   "p": "10 €",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/petit-poet"
+  },
+  {
+   "g": "broc",
+   "j": "2027-02-11",
+   "f": "2027-02-11",
+   "t": "Déballage international",
+   "l": "Puces du Canal, Villeurbanne",
+   "s": "Grand déballage de professionnels, de 7 h à 13 h ; les particuliers sont bienvenus dès 8 h.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/brocantes-et-vide-greniers/deballage-international"
+  },
+  {
+   "g": "libre",
+   "j": "2027-02-12",
+   "f": "2027-02-12",
+   "t": "Lemmy Kilmister, le documentaire",
+   "l": "Jack Jack, Bron",
+   "s": "Projection rock.",
+   "p": "Gratuit",
+   "u": "https://agenda.villemorte.fr/event/rockumentaire-lemmy-kilmister"
+  },
+  {
+   "g": "bebe",
+   "j": "2027-02-13",
+   "f": "2027-02-13",
+   "t": "Mon premier opéra",
+   "l": "Lyon",
+   "s": "Découverte de la voix et de l'opéra, de 10 h 30 à 11 h 30. Une heure : plutôt pour les enfants un peu plus grands.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/mon-premier-opera"
+  },
+  {
+   "g": "broc",
+   "j": "2027-02-13",
+   "f": "2027-02-13",
+   "t": "Bouquinistes du quai de la Pêcherie",
+   "l": "Lyon 1er",
+   "s": "Livres d'occasion sur les quais de Saône.",
+   "p": "",
+   "u": "https://vide-greniers.org/evenements/Villeurbanne-69/F%C3%A9vrier"
+  },
+  {
+   "g": "broc",
+   "j": "2027-02-14",
+   "f": "2027-02-14",
+   "t": "Vide-grenier de Saint-Priest",
+   "l": "Salle Mosaïque, Saint-Priest",
+   "s": "En salle, à une dizaine de kilomètres de Lyon.",
+   "p": "",
+   "u": "https://brocabrac.fr/69/lyon/fevrier/"
+  },
+  {
+   "g": "libre",
+   "j": "2027-02-26",
+   "f": "2027-02-26",
+   "t": "Laida Lertxundi, vernissage",
+   "l": "La Salle de Bains, Lyon 1er",
+   "s": "L'exposition dure jusqu'au 17 avril.",
+   "p": "Gratuit",
+   "u": "https://agenda.villemorte.fr/event/exposition-personnelle-de-laida-lertxundi-vernissage-exposition-du-26022027-au-17042027"
+  },
+  {
+   "g": "libre",
+   "j": "2027-03-09",
+   "f": "2027-03-09",
+   "t": "Becoming Led Zeppelin, le documentaire",
+   "l": "Jack Jack, Bron",
+   "s": "Projection rock.",
+   "p": "Gratuit",
+   "u": "https://agenda.villemorte.fr/event/rockumentaire-becoming-led-zeppelin"
+  },
+  {
+   "g": "scene",
+   "j": "2027-03-18",
+   "f": "2027-03-20",
+   "t": "Là-haut en ciné-concert",
+   "l": "Auditorium, Lyon 3e",
+   "s": "Le film de Pixar avec l'orchestre en direct.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/cine"
+  },
+  {
+   "g": "scene",
+   "j": "2027-04-02",
+   "f": "2027-04-04",
+   "t": "Quais du Polar",
+   "l": "Lyon, plusieurs lieux",
+   "s": "Le grand festival du roman noir.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/cine"
+  },
+  {
+   "g": "broc",
+   "j": "2027-04-28",
+   "f": "2027-04-28",
+   "t": "Vide-grenier des Dragons",
+   "l": "Quartier Saint-Georges, Lyon 5e",
+   "s": "L'un des vide-greniers emblématiques de la ville.",
+   "p": "",
+   "u": "https://www.visiterlyon.com/sortir/l-agenda/brocantes-et-vide-greniers/vide-grenier-des-dragons"
+  }
+ ]
+}
