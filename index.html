@@ -33,14 +33,14 @@ const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+
 const L=(u,n)=>https(u)?`<a href="${e(u)}" target="_blank" rel="noopener">${e(n)}</a>`:'';
 const PERSO='https://claude.ai/artifact/FKZ2nxvD6t4D7aKHSP7TLU';
 const nz=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\$/g,'s').replace(/&/g,' ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-const near=(a,b)=>{a=nz(a);b=nz(b);return !!a&&!!b&&(a==b||a.startsWith(b)||b.startsWith(a))};
+const near=(a,b)=>{a=nz(a);b=nz(b);return !!a&&!!b&&(a==b||(' '+a+' ').includes(' '+b+' ')&&(b.length>4||a.startsWith(b+' '))||(' '+b+' ').includes(' '+a+' ')&&a.length>4)};
 let A=[],n=0,last=0;const Q=[];
 // Deezer limite à 50 requêtes par 5 s : une toutes les 130 ms
-const pump=()=>{const j=Q.shift();if(j){const cb='dz'+n++,s=document.createElement('script'),end=r=>{delete window[cb];s.remove();j.f(r)};window[cb]=end;s.onerror=()=>end(null);s.src='https://api.deezer.com/search/album?output=jsonp&limit=8&callback='+cb+'&q='+encodeURIComponent(j.q);document.head.append(s)}};
+const pump=()=>{const j=Q.shift();if(j){const cb='dz'+n++,s=document.createElement('script'),end=r=>{delete window[cb];s.remove();j.f(r)};window[cb]=end;s.onerror=()=>end(null);s.src='https://api.deezer.com/search/album?output=jsonp&limit=25&callback='+cb+'&q='+encodeURIComponent(j.q);document.head.append(s)}};
 setInterval(pump,130);
 const ask=q=>new Promise(f=>Q.push({q,f}));
 async function cover(x){const div=x.a=='Artistes divers',a=x.a.split(/ & | avec |, /)[0],t=x.t.split(/ : | \/ /)[0];
- for(const q of[(div?'':x.a+' ')+x.t,(div?'':a+' ')+t]){const r=await ask(q),h=(r?.data||[]).find(d=>near(d.title,x.t)||near(d.title,t)?div||near(d.artist?.name||'',x.a)||near(d.artist?.name||'',a):false);
+ for(const q of[(div?'':x.a+' ')+x.t,(div?'':a+' ')+t,...(div?[]:[a])]){const r=await ask(q),h=(r?.data||[]).sort((m,k)=>(k.record_type=='album')-(m.record_type=='album')).find(d=>near(d.title,x.t)||near(d.title,t)?div||near(d.artist?.name||'',x.a)||near(d.artist?.name||'',a):false);
  if(h&&https(h.cover_big)){x.img=h.cover_big;x.dz=h.link;return}}}
 const art=x=>x.img?`<img src="${e(x.img)}" alt="Pochette de ${e(x.t)}">`:`<span>${e(x.t)}</span>`;
 const io=new IntersectionObserver(es=>es.forEach(o=>{if(!o.isIntersecting)return;io.unobserve(o.target);const x=A[o.target.dataset.i];cover(x).then(()=>{if(x.img&&o.target.isConnected)o.target.querySelector('.c').innerHTML=art(x)})}),{rootMargin:'300px'});
