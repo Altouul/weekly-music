@@ -1,0 +1,876 @@
+[
+ {
+  "id": "2027-01-01",
+  "nom": "1er janvier 2027",
+  "note": "Semaine creuse : presque rien n'est sorti pour le Nouvel An. Ce premier numéro rassemble donc des disques marquants de 2026.",
+  "alb": [
+   {
+    "a": "Boards of Canada",
+    "t": "Inferno",
+    "s": "Électronique",
+    "l": "Warp",
+    "d": "sorti le 29 mai 2026",
+    "r": "Premier album en treize ans, et le plus sombre : samples cryptiques, voix de robot, obsession religieuse. La plupart des critiques sont sous le charme, quelques-uns le trouvent trop familier.",
+    "m": [],
+    "u": [
+     [
+      "Beats Per Minute",
+      "https://beatsperminute.com/album-review-boards-of-canada-inferno/",
+      "9/10"
+     ]
+    ],
+    "o": 0,
+    "n": "81/100, 7 critiques"
+   },
+   {
+    "a": "GENA",
+    "t": "The Pleasure Is Yours",
+    "s": "Neo-soul, jazz, rap",
+    "l": "Lex",
+    "d": "sorti le 27 fév. 2026",
+    "r": "La chanteuse Liv.e et le batteur Karriem Riggins, complice de Madlib et d'Erykah Badu. Grooves souples, voix de fumée, beaucoup de liberté et d'humour.",
+    "m": [
+     "Douwannabwitastar"
+    ],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "4e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2490672/stream-liv-e-karriem-riggins-debut-album-as-gena-the-pleasure-is-yours/music",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": "83/100, 6 critiques"
+   },
+   {
+    "a": "Roc Marciano",
+    "t": "Mount Marci II",
+    "s": "Rap new-yorkais",
+    "l": "Pimpire / Marci Enterprises",
+    "d": "sorti le 5 déc. 2026",
+    "r": "La suite de Mt. Marci (2020) : des samples feutrés, une voix presque murmurée et des punchlines très écrites. Q-Tip, Action Bronson et Errol Holden passent en invités. Album de la semaine chez Stereogum.",
+    "m": [],
+    "u": [
+     [
+      "Stereogum",
+      "https://stereogum.com/2530073/album-of-the-week-roc-marciano-mount-marci-ii/reviews/album-of-the-week",
+      "album de la semaine"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "L'Rain",
+    "t": "fata morgana",
+    "s": "Pop expérimentale, psychédélique",
+    "l": "Mexican Summer",
+    "d": "sorti le 14 août 2026",
+    "r": "Collages, parasites et textures soul : son disque le plus aventureux d'après Stereogum, avec une explosion inattendue au huitième titre. À écouter au casque.",
+    "m": [
+     "soulless cycle",
+     "borderline",
+     "july 5th"
+    ],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "6e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2507540/album-of-the-week-lrain-fata-morgana/reviews/album-of-the-week",
+      "album de la semaine, 15e sur 50"
+     ],
+     [
+      "The Line of Best Fit",
+      "https://www.thelineofbestfit.com/albums/lrain-embraces-the-light-and-dark-on-fata-morgana",
+      "8/10"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Scotch Rolex",
+    "t": "Kuzureta Kiroku",
+    "s": "Électroacoustique, percussions",
+    "l": "SVBKVLT (à confirmer)",
+    "d": "chroniqué en déc. 2026",
+    "r": "L'ex-DJ Scotch Egg laisse l'humour de côté : orgue à bouche shō, gongs et tambours pour un disque sombre et guerrier. Peu de sons, beaucoup de menace.",
+    "m": [
+     "Eikouraku",
+     "Yūgō Tsuzumi",
+     "Ranbuon"
+    ],
+    "u": [
+     [
+      "Bandcamp Daily",
+      "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review",
+      "album du jour"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "They Are Gutting a Body of Water",
+    "t": "KOOL FAITH / LOOSIES II",
+    "s": "Shoegaze, mixtape",
+    "l": "ATO / Julia's War",
+    "d": "sorti le 16 oct. 2026",
+    "r": "Vingt-neuf titres en roue libre, entre murs de guitares, électronique et rap, avec Hotline TNT, Spirit of the Beehive ou RXKNephew. Foutraque, mais souvent grisant.",
+    "m": [
+     "kool marder",
+     "the rook",
+     "free willy"
+    ],
+    "u": [
+     [
+      "Beats Per Minute",
+      "https://beatsperminute.com/album-review-they-are-gutting-a-body-of-water-kool-faith-loosies-ii/",
+      ""
+     ],
+     [
+      "Post-Trash",
+      "https://www.post-trash.com/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Josh Johnson",
+    "t": "Animative",
+    "s": "Jazz atmosphérique",
+    "l": "International Anthem / Nonesuch",
+    "d": "bilan 2026",
+    "r": "Un saxophone alto qui dérive dans des textures numériques, à la fois très concret et irréel. NPR le classe 3e de son année, tous styles confondus.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "3e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2515021/album-of-the-week-josh-johnson-animative/reviews/album-of-the-week",
+      "album de la semaine"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Armand Hammer",
+    "t": "Snakes & Ladders",
+    "s": "Rap underground",
+    "l": "Backwoodz Studioz",
+    "d": "bilan 2026",
+    "r": "ELUCID et billy woods sur des productions instables de Kenny Segal, clipping. et Child Actor. Un portrait très noir des États-Unis, rappé avec une assurance totale.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "12e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "8e sur 50"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "PISS",
+    "t": "you made me / skin on linen",
+    "s": "Post-hardcore, noise",
+    "l": "Sub Pop",
+    "d": "sorti le 30 oct. 2026",
+    "r": "Hardcore, bruit et textes parlés. Le disque lourd le mieux noté de l'année, et le numéro un de The Line of Best Fit.",
+    "m": [],
+    "u": [
+     [
+      "The Line of Best Fit",
+      "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "1er sur 50"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "5e sur 50"
+     ]
+    ],
+    "o": 0,
+    "n": "90/100, 20 critiques"
+   },
+   {
+    "a": "Mandy, Indiana",
+    "t": "URGH",
+    "s": "Noise, techno industrielle",
+    "l": "Sacred Bones",
+    "d": "sorti le 6 fév. 2026",
+    "r": "De la rage sur des rythmes de club, chantée surtout en français. Un des disques les plus physiques de l'année, présent dans presque tous les bilans.",
+    "m": [
+     "Magazine"
+    ],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "19e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "28e sur 50"
+     ],
+     [
+      "The Line of Best Fit",
+      "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "6e sur 50"
+     ]
+    ],
+    "o": 0,
+    "n": "84/100, 24 critiques"
+   },
+   {
+    "a": "Damon Locks & D-Composed",
+    "t": "Dawning",
+    "s": "Jazz, quatuor à cordes",
+    "l": "International Anthem",
+    "d": "chroniqué en déc. 2026",
+    "r": "Un quatuor à cordes et des samples à égalité, enregistrés en public dans une ancienne école de Chicago. Ça passe de l'harmonie classique au bruit de vinyle. Bandcamp Daily parle d'un disque exaltant.",
+    "m": [
+     "Dawning (On Us)",
+     "Jet Black Ink",
+     "We Stay Beginning"
+    ],
+    "u": [
+     [
+      "Bandcamp Daily",
+      "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review",
+      "album du jour"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Lawrence Matthews",
+    "t": "Why Not You, Brother?",
+    "s": "Soul, jazz, funk",
+    "l": "Autoproduit",
+    "d": "bilan 2026",
+    "r": "Un ancien rappeur de Memphis, connu comme Don Lifted, raconte l'exploitation à l'américaine. Absent des grandes plateformes de streaming. L'écoute la plus hantée de l'année selon NPR.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "18e sur 26"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Atlas Sound",
+    "t": "Thanatos",
+    "s": "Lo-fi, psychédélique",
+    "l": "4AD",
+    "d": "chroniqué en nov. 2026",
+    "r": "Bradford Cox, de Deerhunter, sort d'un long silence avec des chansons fragiles captées seul sur un huit-pistes. La maladie et la mort y sont partout, mais Stereogum y entend surtout une renaissance.",
+    "m": [
+     "Akron",
+     "Day For Night",
+     "Arcadia"
+    ],
+    "u": [
+     [
+      "Stereogum",
+      "https://stereogum.com/2518477/premature-evaluation-atlas-sound-thanatos/reviews/premature-evaluation",
+      "35e sur 50 au bilan"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Gilla Band",
+    "t": "Pugnello",
+    "s": "Noise rock industriel",
+    "l": "Rough Trade",
+    "d": "sorti le 25 sept. 2026",
+    "r": "Les Irlandais poussent leurs guitares vers la techno industrielle. Bruyant, tendu, et pourtant dansant.",
+    "m": [],
+    "u": [
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "22e sur 50"
+     ],
+     [
+      "The Line of Best Fit",
+      "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "28e sur 50"
+     ]
+    ],
+    "o": 0,
+    "n": "85/100, 21 critiques"
+   },
+   {
+    "a": "Kali Malone",
+    "t": "Burning Song",
+    "s": "Orgue, drone",
+    "l": "Label non précisé",
+    "d": "chroniqué en déc. 2026",
+    "r": "Orgue d'église enregistré à la Thomaskirche de Leipzig, l'église de Bach, avec Lucy Railton au violoncelle et Stephen O'Malley (Sunn O)))) à la guitare. Méditatif, mais pas endormi.",
+    "m": [],
+    "u": [
+     [
+      "Aquarium Drunkard",
+      "https://aquariumdrunkard.com/2026/12/28/kali-malone-the-aquarium-drunkard-interview/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "nowhere else to be",
+    "t": "nowhere else to be",
+    "s": "Shoegaze, noise pop",
+    "l": "Rose Garden",
+    "d": "chroniqué en déc. 2026",
+    "r": "Un duo de Montréal qui ne tient pas en place, entre shoegaze, psyché et dream pop. Un premier disque à part, d'après KEXP.",
+    "m": [],
+    "u": [
+     [
+      "KEXP",
+      "https://www.kexp.org/read/2026/12/7/new-music-reviews-127/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Metropolis Ensemble, Erik Hall & Sandbox Percussion",
+    "t": "Canto Ostinato",
+    "s": "Minimalisme",
+    "l": "Western Vinyl",
+    "d": "bilan 2026",
+    "r": "Nouvelle version d'une heure d'une œuvre néerlandaise vieille de cinquante ans, toute en répétitions. Hypnotique et apaisant selon NPR.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "25e sur 26"
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Dissimulator",
+    "t": "Artifice Dissolves",
+    "s": "Thrash, science-fiction",
+    "l": "20 Buck Spin",
+    "d": "chroniqué en oct. 2026",
+    "r": "Riffs au cordeau dans la lignée de Coroner, voix de robot et dystopie. Court, précis et très amusant selon Treble.",
+    "m": [],
+    "u": [
+     [
+      "Treble",
+      "https://treblezine.com/10-great-metal-albums-of-fall-2026/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Mohammad Syfkhan",
+    "t": "I Love You Ireland",
+    "s": "Bouzouki kurde, dabke",
+    "l": "Nyahh Records",
+    "d": "chroniqué en déc. 2026",
+    "r": "Ancien infirmier à Raqqa, aujourd'hui citoyen irlandais, Syfkhan signe ici son premier disque de compositions. Rythmes de dabke, cordes et saxophone, entre fête et deuil. The Quietus en sort conquis.",
+    "m": [
+     "Zahra",
+     "Ah Yu Donia",
+     "Kul Ajamal"
+    ],
+    "u": [
+     [
+      "The Quietus",
+      "https://thequietus.com/quietus-reviews/mohammad-syfkhan-i-love-you-ireland-review/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "HYUKOH",
+    "t": "33",
+    "s": "Rock psychédélique coréen",
+    "l": "DooRooDooRoo Artist Company",
+    "d": "chroniqué en déc. 2026",
+    "r": "Premier album du groupe seul depuis près de six ans, chanté en coréen, anglais et chinois. Bossa, krautrock et funk s'y croisent sans forcer. KEXP est ébloui d'un bout à l'autre.",
+    "m": [],
+    "u": [
+     [
+      "KEXP",
+      "https://www.kexp.org/read/2026/12/7/new-music-reviews-127/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Krallice",
+    "t": "Scour Order",
+    "s": "Black metal progressif",
+    "l": "Profound Lore",
+    "d": "chroniqué en oct. 2026",
+    "r": "Guitares en couches et mélodies complexes, mais dans une version plus directe et accrocheuse que d'habitude. Treble le range parmi leurs meilleurs.",
+    "m": [
+     "Agonal Shining"
+    ],
+    "u": [
+     [
+      "Treble",
+      "https://treblezine.com/10-great-metal-albums-of-fall-2026/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Neurosis",
+    "t": "An Undying Love for a Burning World",
+    "s": "Sludge, post-metal",
+    "l": "Neurot",
+    "d": "bilan 2026",
+    "r": "Enregistré en secret et sorti sans prévenir, avec Aaron Turner (Sumac, Isis) dans le groupe. Riffs énormes et longues plages suspendues. Présent à la fois chez NPR et Stereogum.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "26e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "32e sur 50"
+     ]
+    ],
+    "o": 0,
+    "n": "89/100, 10 critiques"
+   },
+   {
+    "a": "Omertà",
+    "t": "Âmes Bleus",
+    "s": "Rock libre, psychédélique",
+    "l": "Standard In-Fi / Zamzamrec / Carton",
+    "d": "chroniqué en nov. 2026",
+    "r": "Troisième album du groupe français : motifs qui tournent en boucle, guitares liquides, voix surtout parlée. Un disque mélancolique où The Quietus conseille de se laisser couler.",
+    "m": [
+     "L'Étendue Du Lieu"
+    ],
+    "u": [
+     [
+      "The Quietus",
+      "https://thequietus.com/quietus-reviews/quietus-international/best-new-french-music-review-saravah-elizabeth-vogler-omerta-ino-casablanca/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Kill Alters",
+    "t": "We Can Rot Together",
+    "s": "Hyperpop, rave",
+    "l": "Hausu Mountain",
+    "d": "chroniqué en nov. 2026",
+    "r": "Dix-sept morceaux enchaînés comme un DJ set survolté : trance, techno de Detroit, hardcore, baile funk. Bonnie Baxter est désormais seule aux commandes.",
+    "m": [
+     "Lets Fking Go",
+     "On The Floor",
+     "We Can Rot Together"
+    ],
+    "u": [
+     [
+      "The Quietus",
+      "https://thequietus.com/quietus-reviews/kill-alters-we-can-rot-together-review/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Misha Panfilov Septet",
+    "t": "Live in Leipzig and Berlin",
+    "s": "Jazz cosmique",
+    "l": "Label non précisé",
+    "d": "chroniqué en déc. 2026",
+    "r": "Quatre longues prises de concert, patientes, entre groove sinueux et apesanteur. Dans la lignée du live à Stockholm et Tallinn de 2024.",
+    "m": [],
+    "u": [
+     [
+      "Aquarium Drunkard",
+      "https://aquariumdrunkard.com/2026/12/28/misha-panfilov-septet-live-in-leipzig-and-berlin/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Godflesh",
+    "t": "Decay",
+    "s": "Metal industriel",
+    "l": "Relapse",
+    "d": "chroniqué en oct. 2026",
+    "r": "Pilonnage massif, guitares barbelées et vrais moments de malaise. Treble y voit une pièce remarquable d'une seconde carrière qui approche de sa fin.",
+    "m": [],
+    "u": [
+     [
+      "Treble",
+      "https://treblezine.com/10-great-metal-albums-of-fall-2026/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Criolo, Amaro Freitas & Dino D'Santiago",
+    "t": "Criolo Amaro e Dino",
+    "s": "Samba, bossa, jazz",
+    "l": "Criolo Produções",
+    "d": "bilan 2026",
+    "r": "Un rappeur de São Paulo, un pianiste de jazz et un chanteur d'origine cap-verdienne. KEXP parlait déjà d'un chef-d'œuvre en mars, et le disque a depuis reçu un Latin Grammy.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "14e sur 26"
+     ],
+     [
+      "KEXP",
+      "https://kexp.org/read/2026/3/2/new-music-reviews-32/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Dééfait",
+    "t": "Dééfait",
+    "s": "Noise rock, krautrock",
+    "l": "Ici, d'ailleurs",
+    "d": "chroniqué en nov. 2026",
+    "r": "Premier album de ce groupe français : basse qui mijote, batterie musclée, voix hurlée sous effets. Déjà un style à lui.",
+    "m": [],
+    "u": [
+     [
+      "The Quietus",
+      "https://thequietus.com/quietus-reviews/quietus-international/best-new-french-music-review-saravah-elizabeth-vogler-omerta-ino-casablanca/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "Bazaazal",
+    "t": "Vibrational State",
+    "s": "House jazzy, broken beat",
+    "l": "Tru Thoughts",
+    "d": "chroniqué en déc. 2026",
+    "r": "Premier album d'un producteur britannique très discret. Voix soul, afrobeat et production soignée, pensés pour danser. KEXP n'y trouve que du bon.",
+    "m": [],
+    "u": [
+     [
+      "KEXP",
+      "https://www.kexp.org/read/2026/12/7/new-music-reviews-127/",
+      ""
+     ]
+    ],
+    "o": 0,
+    "n": ""
+   },
+   {
+    "a": "underscores",
+    "t": "U",
+    "s": "Hyperpop, électropop",
+    "l": "Corporate Rockmusic / Mom+Pop",
+    "d": "sorti le 20 mars 2026",
+    "r": "Pop futuriste très produite, sans morceau faible d'après NPR. Parmi les trois disques les mieux notés de 2026.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "5e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "6e sur 50"
+     ],
+     [
+      "The Line of Best Fit",
+      "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "4e sur 50"
+     ]
+    ],
+    "o": 2,
+    "n": "89/100, 12 critiques"
+   },
+   {
+    "a": "Radie Peat",
+    "t": "No Human Tongue Can Tell",
+    "s": "Folk irlandais",
+    "l": "Rough Trade",
+    "d": "sorti le 13 nov. 2026",
+    "r": "Une chanteuse folk irlandaise qui frotte la tradition à l'électronique et au psychédélisme. Bien plus étrange que du folk sage.",
+    "m": [],
+    "u": [
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "43e sur 50"
+     ]
+    ],
+    "o": 2,
+    "n": "86/100, 10 critiques"
+   },
+   {
+    "a": "Olivia Rodrigo",
+    "t": "you seem pretty sad for a girl so in love",
+    "s": "Pop, new wave",
+    "l": "Geffen",
+    "d": "sorti le 12 juin 2026",
+    "r": "Le gros succès pop de l'année : ruptures, guitares et new wave des années 80. Les critiques suivent autant que le public.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "7e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "7e sur 50"
+     ]
+    ],
+    "o": 2,
+    "n": "85/100, 32 critiques"
+   },
+   {
+    "a": "Fontaines D.C.",
+    "t": "Dopamine Chamber",
+    "s": "Post-punk, darkwave",
+    "l": "XL",
+    "d": "sorti le 16 oct. 2026",
+    "r": "Synthés troubles, rythmes froids et un duo avec Rosalía. Sans doute le disque de rock dont on a le plus parlé cette année.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "24e sur 26"
+     ]
+    ],
+    "o": 2,
+    "n": "84/100, 39 critiques"
+   },
+   {
+    "a": "Aldous Harding",
+    "t": "Train on the Island",
+    "s": "Indie folk",
+    "l": "4AD",
+    "d": "sorti le 8 mai 2026",
+    "r": "Arrangements maigres, textes étranges et précis. Cité dans presque tous les bilans, y compris dans des rédactions très différentes.",
+    "m": [],
+    "u": [
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "11e sur 26"
+     ],
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "19e sur 50"
+     ],
+     [
+      "The Line of Best Fit",
+      "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "14e sur 50"
+     ]
+    ],
+    "o": 2,
+    "n": "83/100, 20 critiques"
+   },
+   {
+    "a": "Tinashe",
+    "t": "Popstar",
+    "s": "Pop, R&B, club",
+    "l": "Nice Life / Atlantic",
+    "d": "bilan 2026",
+    "r": "Numéro un de l'année chez Stereogum : une pop de club nourrie de ses années de galère dans l'industrie.",
+    "m": [],
+    "u": [
+     [
+      "Stereogum",
+      "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "1er sur 50"
+     ],
+     [
+      "NPR Music",
+      "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "13e sur 26"
+     ],
+     [
+      "The Line of Best Fit",
+      "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "5e sur 50"
+     ]
+    ],
+    "o": 2,
+    "n": ""
+   },
+   {
+    "a": "Artistes divers",
+    "t": "Sound City Joburg : South Africa's Township Soul 1969-1981",
+    "s": "Soul sud-africaine, funk",
+    "l": "Analog Africa",
+    "d": "enregistré 1969-1981, compilé en 2026",
+    "r": "Vingt-deux titres des townships de Johannesburg sous l'apartheid : orgue hypnotique, cuivres et percussions roulantes. Le livret retrace musiciens, clubs et labels.",
+    "m": [
+     "I Dig Soul",
+     "Take It",
+     "Swing Africa"
+    ],
+    "u": [
+     [
+      "Bandcamp Daily",
+      "https://daily.bandcamp.com/album-of-the-day/various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review",
+      "album du jour"
+     ]
+    ],
+    "o": 1,
+    "n": ""
+   },
+   {
+    "a": "Morphine",
+    "t": "Cocoon",
+    "s": "Rock, blues, jazz",
+    "l": "Label non précisé",
+    "d": "enregistré en 1998-99, sorti en 2026",
+    "r": "L'album perdu de Morphine, écarté à l'époque par DreamWorks faute de tube. Voix grave, saxophones et basse, à peine plus de trente minutes. Un vrai point final pour le groupe.",
+    "m": [
+     "Justine",
+     "Tomorrow",
+     "Wig"
+    ],
+    "u": [
+     [
+      "Bandcamp Daily",
+      "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review",
+      "album du jour"
+     ]
+    ],
+    "o": 1,
+    "n": ""
+   },
+   {
+    "a": "Brigitte Fontaine & Areski",
+    "t": "Comme à la radio",
+    "s": "Chanson expérimentale",
+    "l": "Wewantsounds (réédition)",
+    "d": "réédité en 2026",
+    "r": "Un classique de la chanson radicale, de retour avec un livret soigné. Un second volume, On Air, réunit des séances radio encore plus libres.",
+    "m": [],
+    "u": [
+     [
+      "The Quietus",
+      "https://thequietus.com/quietus-reviews/quietus-international/best-new-french-music-review-saravah-elizabeth-vogler-omerta-ino-casablanca/",
+      ""
+     ]
+    ],
+    "o": 1,
+    "n": ""
+   },
+   {
+    "a": "Boris avec Michio Kurihara",
+    "t": "Live at Fever 20181229",
+    "s": "Rock lourd, psychédélique",
+    "l": "Drag City",
+    "d": "concert de 2018, sorti en déc. 2026",
+    "r": "Presque tout l'album Rainbow (2006) rejoué à Tokyo, très fort, devant un public silencieux. Le son est donc limpide. Rainbow est réédité en même temps.",
+    "m": [
+     "Rafflesia",
+     "Starship Narrator",
+     "Shine"
+    ],
+    "u": [
+     [
+      "The Quietus",
+      "https://thequietus.com/quietus-reviews/reissue-of-the-week/boris-michio-kurihara-live/",
+      "réédition de la semaine"
+     ]
+    ],
+    "o": 1,
+    "n": ""
+   },
+   {
+    "a": "Clipse",
+    "t": "Hell Hath No Fury",
+    "s": "Rap",
+    "l": "Re-Up Gang / Star Trak",
+    "d": "2006, vingt ans",
+    "r": "Drones, claquements de mains militaires et batteries mécaniques des Neptunes. Boudé par le grand public à sa sortie, chef-d'œuvre pour Stereogum, qui le réécoute vingt ans après.",
+    "m": [
+     "Mr. Me Too",
+     "Nightmares",
+     "Keys Open Doors"
+    ],
+    "u": [
+     [
+      "Stereogum",
+      "https://stereogum.com/2518866/hell-hath-no-fury-turns-20/reviews/the-anniversary",
+      ""
+     ]
+    ],
+    "o": 1,
+    "n": ""
+   }
+  ]
+ }
+]
